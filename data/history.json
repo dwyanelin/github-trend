@@ -93,7 +93,7 @@
     },
     "kajisho5/ffmpeg-skill": {
       "fullName": "kajisho5/ffmpeg-skill",
-      "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+      "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "firstSeenAt": "2026-11-16T18:04:45.792Z"
@@ -142,7 +142,7 @@
     },
     "cathrynlavery/diagram-design": {
       "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "firstSeenAt": "2026-11-19T12:36:13.504Z"
@@ -207,10 +207,6 @@
   "snapshots": {
     "meta/astryx": [
       {
-        "stars": 32871,
-        "at": "2026-11-25T00:25:55.968Z"
-      },
-      {
         "stars": 33022,
         "at": "2026-11-25T13:58:59.518Z"
       },
@@ -265,13 +261,13 @@
       {
         "stars": 34264,
         "at": "2026-12-01T14:57:45.329Z"
+      },
+      {
+        "stars": 34393,
+        "at": "2026-12-02T13:39:06.940Z"
       }
     ],
     "we-promise/sure": [
-      {
-        "stars": 17774,
-        "at": "2026-11-25T00:25:56.048Z"
-      },
       {
         "stars": 17867,
         "at": "2026-11-25T13:58:59.630Z"
@@ -327,13 +323,13 @@
       {
         "stars": 18676,
         "at": "2026-12-01T14:57:45.396Z"
+      },
+      {
+        "stars": 18779,
+        "at": "2026-12-02T13:39:06.920Z"
       }
     ],
     "GoogleChrome/modern-web-guidance-src": [
-      {
-        "stars": 10813,
-        "at": "2026-11-25T00:25:55.116Z"
-      },
       {
         "stars": 10964,
         "at": "2026-11-25T13:58:58.466Z"
@@ -389,13 +385,13 @@
       {
         "stars": 12178,
         "at": "2026-12-01T14:57:44.490Z"
+      },
+      {
+        "stars": 12349,
+        "at": "2026-12-02T13:39:05.985Z"
       }
     ],
     "pookjw/HermesEnabler": [
-      {
-        "stars": 2489,
-        "at": "2026-11-25T00:25:56.010Z"
-      },
       {
         "stars": 2506,
         "at": "2026-11-25T13:58:59.508Z"
@@ -451,13 +447,13 @@
       {
         "stars": 2717,
         "at": "2026-12-01T14:57:45.243Z"
+      },
+      {
+        "stars": 2747,
+        "at": "2026-12-02T13:39:06.861Z"
       }
     ],
     "alibaba/open-code-review": [
-      {
-        "stars": 56048,
-        "at": "2026-11-25T00:25:55.078Z"
-      },
       {
         "stars": 56257,
         "at": "2026-11-25T13:58:58.582Z"
@@ -513,13 +509,13 @@
       {
         "stars": 57656,
         "at": "2026-12-01T14:57:44.483Z"
+      },
+      {
+        "stars": 57841,
+        "at": "2026-12-02T13:39:06.036Z"
       }
     ],
     "backnotprop/plannotator": [
-      {
-        "stars": 14886,
-        "at": "2026-11-25T00:25:55.128Z"
-      },
       {
         "stars": 15015,
         "at": "2026-11-25T13:58:58.631Z"
@@ -575,13 +571,13 @@
       {
         "stars": 16008,
         "at": "2026-12-01T14:57:44.455Z"
+      },
+      {
+        "stars": 16151,
+        "at": "2026-12-02T13:39:05.985Z"
       }
     ],
     "tradermonty/claude-trading-skills": [
-      {
-        "stars": 8295,
-        "at": "2026-11-25T00:25:55.974Z"
-      },
       {
         "stars": 8407,
         "at": "2026-11-25T13:58:59.455Z"
@@ -637,13 +633,13 @@
       {
         "stars": 9317,
         "at": "2026-12-01T14:57:45.277Z"
+      },
+      {
+        "stars": 9450,
+        "at": "2026-12-02T13:39:06.850Z"
       }
     ],
     "ChromeDevTools/chrome-devtools-mcp": [
-      {
-        "stars": 59212,
-        "at": "2026-11-25T00:25:55.104Z"
-      },
       {
         "stars": 59310,
         "at": "2026-11-25T13:58:59.457Z"
@@ -699,13 +695,13 @@
       {
         "stars": 60058,
         "at": "2026-12-01T14:57:45.308Z"
+      },
+      {
+        "stars": 60166,
+        "at": "2026-12-02T13:39:06.900Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
-      {
-        "stars": 21565,
-        "at": "2026-11-25T00:25:55.989Z"
-      },
       {
         "stars": 21682,
         "at": "2026-11-25T13:58:59.598Z"
@@ -761,13 +757,13 @@
       {
         "stars": 22353,
         "at": "2026-12-01T14:57:45.286Z"
+      },
+      {
+        "stars": 22458,
+        "at": "2026-12-02T13:39:06.871Z"
       }
     ],
     "dream-num/univer": [
-      {
-        "stars": 31686,
-        "at": "2026-11-25T00:25:55.986Z"
-      },
       {
         "stars": 31810,
         "at": "2026-11-25T13:58:59.513Z"
@@ -823,13 +819,13 @@
       {
         "stars": 32300,
         "at": "2026-12-01T14:57:45.246Z"
+      },
+      {
+        "stars": 32383,
+        "at": "2026-12-02T13:39:06.880Z"
       }
     ],
     "elementalsouls/Claude-BugHunter": [
-      {
-        "stars": 21456,
-        "at": "2026-11-25T00:25:54.269Z"
-      },
       {
         "stars": 22367,
         "at": "2026-11-25T13:58:57.538Z"
@@ -885,13 +881,13 @@
       {
         "stars": 31114,
         "at": "2026-12-01T14:57:43.604Z"
+      },
+      {
+        "stars": 32582,
+        "at": "2026-12-02T13:39:05.074Z"
       }
     ],
     "google-labs-code/stitch-skills": [
-      {
-        "stars": 12648,
-        "at": "2026-11-25T00:25:55.153Z"
-      },
       {
         "stars": 12864,
         "at": "2026-11-25T13:58:58.515Z"
@@ -947,13 +943,13 @@
       {
         "stars": 15132,
         "at": "2026-12-01T14:57:44.438Z"
+      },
+      {
+        "stars": 15504,
+        "at": "2026-12-02T13:39:06.008Z"
       }
     ],
     "mvanhorn/last30days-skill": [
-      {
-        "stars": 74199,
-        "at": "2026-11-25T00:25:54.357Z"
-      },
       {
         "stars": 74802,
         "at": "2026-11-25T13:58:57.427Z"
@@ -1009,13 +1005,13 @@
       {
         "stars": 78685,
         "at": "2026-12-01T14:57:43.632Z"
+      },
+      {
+        "stars": 79322,
+        "at": "2026-12-02T13:39:05.073Z"
       }
     ],
     "kajisho5/ffmpeg-skill": [
-      {
-        "stars": 10672,
-        "at": "2026-11-25T00:25:55.974Z"
-      },
       {
         "stars": 10946,
         "at": "2026-11-25T13:58:59.510Z"
@@ -1071,13 +1067,13 @@
       {
         "stars": 13280,
         "at": "2026-12-01T14:57:45.298Z"
+      },
+      {
+        "stars": 13578,
+        "at": "2026-12-02T13:39:06.894Z"
       }
     ],
     "obra/superpowers": [
-      {
-        "stars": 325788,
-        "at": "2026-11-25T00:25:54.301Z"
-      },
       {
         "stars": 326292,
         "at": "2026-11-25T13:58:57.445Z"
@@ -1133,13 +1129,13 @@
       {
         "stars": 331412,
         "at": "2026-12-01T14:57:43.620Z"
+      },
+      {
+        "stars": 331073,
+        "at": "2026-12-02T13:39:05.082Z"
       }
     ],
     "cursor/plugins": [
-      {
-        "stars": 19206,
-        "at": "2026-11-25T00:25:54.371Z"
-      },
       {
         "stars": 19434,
         "at": "2026-11-25T13:58:57.521Z"
@@ -1195,13 +1191,13 @@
       {
         "stars": 20770,
         "at": "2026-12-01T14:57:43.663Z"
+      },
+      {
+        "stars": 20976,
+        "at": "2026-12-02T13:39:05.206Z"
       }
     ],
     "jingyaogong/minimind": [
-      {
-        "stars": 70175,
-        "at": "2026-11-25T00:25:54.278Z"
-      },
       {
         "stars": 70780,
         "at": "2026-11-25T13:58:57.458Z"
@@ -1257,13 +1253,13 @@
       {
         "stars": 74147,
         "at": "2026-12-01T14:57:43.595Z"
+      },
+      {
+        "stars": 74648,
+        "at": "2026-12-02T13:39:05.098Z"
       }
     ],
     "HKUDS/CLI-Anything": [
-      {
-        "stars": 64747,
-        "at": "2026-11-25T00:25:54.279Z"
-      },
       {
         "stars": 65395,
         "at": "2026-11-25T13:58:57.489Z"
@@ -1319,13 +1315,13 @@
       {
         "stars": 69230,
         "at": "2026-12-01T14:57:43.626Z"
+      },
+      {
+        "stars": 69743,
+        "at": "2026-12-02T13:39:05.071Z"
       }
     ],
     "openvinotoolkit/openvino": [
-      {
-        "stars": 12462,
-        "at": "2026-11-25T00:25:54.280Z"
-      },
       {
         "stars": 12579,
         "at": "2026-11-25T13:58:57.488Z"
@@ -1381,13 +1377,13 @@
       {
         "stars": 13413,
         "at": "2026-12-01T14:57:43.647Z"
+      },
+      {
+        "stars": 13554,
+        "at": "2026-12-02T13:39:05.146Z"
       }
     ],
     "nginx/nginx": [
-      {
-        "stars": 33217,
-        "at": "2026-11-25T00:25:54.264Z"
-      },
       {
         "stars": 33311,
         "at": "2026-11-25T13:58:57.600Z"
@@ -1443,13 +1439,13 @@
       {
         "stars": 34104,
         "at": "2026-12-01T14:57:43.653Z"
+      },
+      {
+        "stars": 34221,
+        "at": "2026-12-02T13:39:05.130Z"
       }
     ],
     "cathrynlavery/diagram-design": [
-      {
-        "stars": 72019,
-        "at": "2026-11-25T00:25:54.305Z"
-      },
       {
         "stars": 72627,
         "at": "2026-11-25T13:58:57.559Z"
@@ -1505,13 +1501,13 @@
       {
         "stars": 76906,
         "at": "2026-12-01T14:57:43.629Z"
+      },
+      {
+        "stars": 77582,
+        "at": "2026-12-02T13:39:05.118Z"
       }
     ],
     "firecrawl/firecrawl": [
-      {
-        "stars": 208922,
-        "at": "2026-11-25T00:25:54.326Z"
-      },
       {
         "stars": 209603,
         "at": "2026-11-25T13:58:57.650Z"
@@ -1567,13 +1563,13 @@
       {
         "stars": 214226,
         "at": "2026-12-01T14:57:43.616Z"
+      },
+      {
+        "stars": 214973,
+        "at": "2026-12-02T13:39:05.122Z"
       }
     ],
     "zhouxiaoka/autoclip": [
-      {
-        "stars": 15319,
-        "at": "2026-11-25T00:25:55.127Z"
-      },
       {
         "stars": 15938,
         "at": "2026-11-25T13:58:58.537Z"
@@ -1629,13 +1625,13 @@
       {
         "stars": 20005,
         "at": "2026-12-01T14:57:44.448Z"
+      },
+      {
+        "stars": 20714,
+        "at": "2026-12-02T13:39:05.982Z"
       }
     ],
     "XiaoYouChR/Ghost-Downloader-3": [
-      {
-        "stars": 17311,
-        "at": "2026-11-25T00:25:55.085Z"
-      },
       {
         "stars": 17941,
         "at": "2026-11-25T13:58:58.479Z"
@@ -1691,13 +1687,13 @@
       {
         "stars": 22501,
         "at": "2026-12-01T14:57:44.492Z"
+      },
+      {
+        "stars": 23223,
+        "at": "2026-12-02T13:39:05.993Z"
       }
     ],
     "mjmirza/app-store-compliance": [
-      {
-        "stars": 5847,
-        "at": "2026-11-25T00:25:55.088Z"
-      },
       {
         "stars": 6269,
         "at": "2026-11-25T13:58:58.477Z"
@@ -1753,13 +1749,13 @@
       {
         "stars": 10052,
         "at": "2026-12-01T14:57:44.416Z"
+      },
+      {
+        "stars": 10429,
+        "at": "2026-12-02T13:39:06.021Z"
       }
     ],
     "Tracer-Cloud/opensre": [
-      {
-        "stars": 15182,
-        "at": "2026-11-25T00:25:55.235Z"
-      },
       {
         "stars": 15381,
         "at": "2026-11-25T13:58:58.507Z"
@@ -1815,13 +1811,13 @@
       {
         "stars": 17204,
         "at": "2026-12-01T14:57:44.478Z"
+      },
+      {
+        "stars": 17489,
+        "at": "2026-12-02T13:39:06.019Z"
       }
     ],
     "toeverything/AFFiNE": [
-      {
-        "stars": 77983,
-        "at": "2026-11-25T00:25:55.154Z"
-      },
       {
         "stars": 78270,
         "at": "2026-11-25T13:58:58.468Z"
@@ -1877,6 +1873,10 @@
       {
         "stars": 81138,
         "at": "2026-12-01T14:57:44.483Z"
+      },
+      {
+        "stars": 81549,
+        "at": "2026-12-02T13:39:06.089Z"
       }
     ],
     "n8n-io/nod": [
@@ -1935,6 +1935,10 @@
       {
         "stars": 5859,
         "at": "2026-12-01T14:57:44.437Z"
+      },
+      {
+        "stars": 6132,
+        "at": "2026-12-02T13:39:06.031Z"
       }
     ],
     "obsidianmd/obsidian-skills": [
@@ -1981,11 +1985,14 @@
       {
         "stars": 55520,
         "at": "2026-12-01T14:57:45.332Z"
+      },
+      {
+        "stars": 55769,
+        "at": "2026-12-02T13:39:06.910Z"
       }
     ]
   },
   "sentAlerts": {
-    "elementalsouls/Claude-BugHunter|24h": "2026-11-25T00:25:56.703Z",
     "HKUDS/CLI-Anything|24h": "2026-11-25T13:59:00.761Z",
     "firecrawl/firecrawl|24h": "2026-11-25T13:59:00.761Z",
     "cathrynlavery/diagram-design|24h": "2026-11-25T13:59:00.761Z",
