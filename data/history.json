@@ -356,6 +356,27 @@
       "language": "Python",
       "url": "https://github.com/figma/mcp-server-guide",
       "firstSeenAt": "2026-12-05T16:52:59.067Z"
+    },
+    "debpalash/VoiceStudio": {
+      "fullName": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "language": "Python",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "firstSeenAt": "2026-12-06T12:58:38.946Z"
+    },
+    "RinDig/icm-architect": {
+      "fullName": "RinDig/icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "url": "https://github.com/RinDig/icm-architect",
+      "firstSeenAt": "2026-12-06T12:58:38.975Z"
+    },
+    "kunkundi/crossdesk": {
+      "fullName": "kunkundi/crossdesk",
+      "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
+      "language": "C++",
+      "url": "https://github.com/kunkundi/crossdesk",
+      "firstSeenAt": "2026-12-06T12:58:39.851Z"
     }
   },
   "snapshots": {
@@ -645,6 +666,10 @@
       {
         "stars": 60995,
         "at": "2026-12-06T01:31:46.723Z"
+      },
+      {
+        "stars": 61179,
+        "at": "2026-12-06T12:58:38.990Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
@@ -755,6 +780,10 @@
       {
         "stars": 35406,
         "at": "2026-12-05T06:40:17.900Z"
+      },
+      {
+        "stars": 35719,
+        "at": "2026-12-06T12:58:39.878Z"
       }
     ],
     "google-labs-code/stitch-skills": [
@@ -805,6 +834,10 @@
       {
         "stars": 16722,
         "at": "2026-12-06T01:31:47.536Z"
+      },
+      {
+        "stars": 16872,
+        "at": "2026-12-06T12:58:40.947Z"
       }
     ],
     "mvanhorn/last30days-skill": [
@@ -855,6 +888,10 @@
       {
         "stars": 81076,
         "at": "2026-12-06T01:31:46.745Z"
+      },
+      {
+        "stars": 81264,
+        "at": "2026-12-06T12:58:39.845Z"
       }
     ],
     "kajisho5/ffmpeg-skill": [
@@ -939,6 +976,10 @@
       {
         "stars": 333351,
         "at": "2026-12-06T01:31:47.498Z"
+      },
+      {
+        "stars": 333609,
+        "at": "2026-12-06T12:58:40.918Z"
       }
     ],
     "cursor/plugins": [
@@ -989,6 +1030,10 @@
       {
         "stars": 21905,
         "at": "2026-12-06T01:31:45.911Z"
+      },
+      {
+        "stars": 22022,
+        "at": "2026-12-06T12:58:40.892Z"
       }
     ],
     "jingyaogong/minimind": [
@@ -1183,6 +1228,10 @@
       {
         "stars": 79569,
         "at": "2026-12-06T01:31:46.729Z"
+      },
+      {
+        "stars": 79751,
+        "at": "2026-12-06T12:58:39.896Z"
       }
     ],
     "firecrawl/firecrawl": [
@@ -1267,6 +1316,10 @@
       {
         "stars": 22357,
         "at": "2026-12-06T01:31:46.699Z"
+      },
+      {
+        "stars": 22498,
+        "at": "2026-12-06T12:58:40.135Z"
       }
     ],
     "XiaoYouChR/Ghost-Downloader-3": [
@@ -1525,6 +1578,10 @@
       {
         "stars": 20527,
         "at": "2026-12-05T06:40:17.122Z"
+      },
+      {
+        "stars": 21073,
+        "at": "2026-12-06T12:58:38.980Z"
       }
     ],
     "ravindu644/Droidspaces-OSS": [
@@ -1553,6 +1610,10 @@
       {
         "stars": 91322,
         "at": "2026-12-06T01:31:45.905Z"
+      },
+      {
+        "stars": 91449,
+        "at": "2026-12-06T12:58:39.112Z"
       }
     ],
     "thesysdev/openui": [
@@ -1571,6 +1632,10 @@
       {
         "stars": 18243,
         "at": "2026-12-06T01:31:45.958Z"
+      },
+      {
+        "stars": 18775,
+        "at": "2026-12-06T12:58:39.015Z"
       }
     ],
     "Infisical/infisical": [
@@ -1589,6 +1654,10 @@
       {
         "stars": 31982,
         "at": "2026-12-06T01:31:45.938Z"
+      },
+      {
+        "stars": 32289,
+        "at": "2026-12-06T12:58:38.998Z"
       }
     ],
     "TauricResearch/TradingAgents": [
@@ -1627,6 +1696,10 @@
       {
         "stars": 45722,
         "at": "2026-12-06T01:31:46.715Z"
+      },
+      {
+        "stars": 45839,
+        "at": "2026-12-06T12:58:39.921Z"
       }
     ],
     "anthropics/formal-math": [
@@ -1645,6 +1718,10 @@
       {
         "stars": 2033,
         "at": "2026-12-06T01:31:46.717Z"
+      },
+      {
+        "stars": 2080,
+        "at": "2026-12-06T12:58:39.863Z"
       }
     ],
     "VoltAgent/awesome-design-md": [
@@ -1663,6 +1740,10 @@
       {
         "stars": 134851,
         "at": "2026-12-06T01:31:46.704Z"
+      },
+      {
+        "stars": 135432,
+        "at": "2026-12-06T12:58:39.860Z"
       }
     ],
     "yc-software/qm": [
@@ -1681,6 +1762,10 @@
       {
         "stars": 16360,
         "at": "2026-12-06T01:31:47.552Z"
+      },
+      {
+        "stars": 16388,
+        "at": "2026-12-06T12:58:40.866Z"
       }
     ],
     "stablyai/orca": [
@@ -1699,6 +1784,10 @@
       {
         "stars": 158314,
         "at": "2026-12-06T01:31:46.743Z"
+      },
+      {
+        "stars": 159381,
+        "at": "2026-12-06T12:58:39.872Z"
       }
     ],
     "BitterSecurity/Decepticon": [
@@ -1715,6 +1804,10 @@
       {
         "stars": 52029,
         "at": "2026-12-06T01:31:45.895Z"
+      },
+      {
+        "stars": 52729,
+        "at": "2026-12-06T12:58:38.955Z"
       }
     ],
     "Alishahryar1/free-claude-code": [
@@ -1735,6 +1828,10 @@
       {
         "stars": 24491,
         "at": "2026-12-06T01:31:45.916Z"
+      },
+      {
+        "stars": 24612,
+        "at": "2026-12-06T12:58:38.998Z"
       }
     ],
     "ggml-org/llama.cpp": [
@@ -1755,6 +1852,10 @@
       {
         "stars": 81229,
         "at": "2026-12-06T01:31:45.937Z"
+      },
+      {
+        "stars": 81443,
+        "at": "2026-12-06T12:58:38.980Z"
       }
     ],
     "ArnasDon/wacrm": [
@@ -1765,6 +1866,10 @@
       {
         "stars": 3279,
         "at": "2026-12-06T01:31:46.704Z"
+      },
+      {
+        "stars": 3413,
+        "at": "2026-12-06T12:58:39.846Z"
       }
     ],
     "figma/mcp-server-guide": [
@@ -1775,6 +1880,24 @@
       {
         "stars": 2401,
         "at": "2026-12-06T01:31:46.685Z"
+      }
+    ],
+    "debpalash/VoiceStudio": [
+      {
+        "stars": 123876,
+        "at": "2026-12-06T12:58:38.946Z"
+      }
+    ],
+    "RinDig/icm-architect": [
+      {
+        "stars": 6671,
+        "at": "2026-12-06T12:58:38.975Z"
+      }
+    ],
+    "kunkundi/crossdesk": [
+      {
+        "stars": 11961,
+        "at": "2026-12-06T12:58:39.851Z"
       }
     ]
   },
