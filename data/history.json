@@ -401,7 +401,7 @@
     },
     "jackwener/OpenCLI": {
       "fullName": "jackwener/OpenCLI",
-      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "url": "https://github.com/jackwener/OpenCLI",
       "firstSeenAt": "2026-12-07T21:30:52.419Z"
@@ -603,6 +603,10 @@
       {
         "stars": 61728,
         "at": "2026-12-07T21:30:52.463Z"
+      },
+      {
+        "stars": 61954,
+        "at": "2026-12-08T10:15:06.800Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
@@ -681,6 +685,10 @@
       {
         "stars": 36284,
         "at": "2026-12-07T21:30:53.247Z"
+      },
+      {
+        "stars": 36533,
+        "at": "2026-12-08T10:15:07.576Z"
       }
     ],
     "google-labs-code/stitch-skills": [
@@ -731,6 +739,10 @@
       {
         "stars": 17174,
         "at": "2026-12-07T21:30:53.388Z"
+      },
+      {
+        "stars": 17276,
+        "at": "2026-12-08T10:15:07.638Z"
       }
     ],
     "mvanhorn/last30days-skill": [
@@ -781,6 +793,10 @@
       {
         "stars": 81888,
         "at": "2026-12-07T21:30:53.274Z"
+      },
+      {
+        "stars": 82149,
+        "at": "2026-12-08T10:15:07.655Z"
       }
     ],
     "kajisho5/ffmpeg-skill": [
@@ -849,6 +865,10 @@
       {
         "stars": 334403,
         "at": "2026-12-07T21:30:53.282Z"
+      },
+      {
+        "stars": 334704,
+        "at": "2026-12-08T10:15:07.607Z"
       }
     ],
     "cursor/plugins": [
@@ -899,6 +919,10 @@
       {
         "stars": 22288,
         "at": "2026-12-07T21:30:53.294Z"
+      },
+      {
+        "stars": 22439,
+        "at": "2026-12-08T10:15:07.607Z"
       }
     ],
     "jingyaogong/minimind": [
@@ -1029,6 +1053,10 @@
       {
         "stars": 80309,
         "at": "2026-12-07T21:30:53.283Z"
+      },
+      {
+        "stars": 80594,
+        "at": "2026-12-08T10:15:07.593Z"
       }
     ],
     "firecrawl/firecrawl": [
@@ -1097,6 +1125,10 @@
       {
         "stars": 22990,
         "at": "2026-12-07T21:30:53.310Z"
+      },
+      {
+        "stars": 23188,
+        "at": "2026-12-08T10:15:07.588Z"
       }
     ],
     "XiaoYouChR/Ghost-Downloader-3": [
@@ -1315,6 +1347,10 @@
       {
         "stars": 92035,
         "at": "2026-12-07T21:30:51.661Z"
+      },
+      {
+        "stars": 92175,
+        "at": "2026-12-08T10:15:05.866Z"
       }
     ],
     "thesysdev/openui": [
@@ -1349,6 +1385,10 @@
       {
         "stars": 20465,
         "at": "2026-12-07T21:30:51.631Z"
+      },
+      {
+        "stars": 21104,
+        "at": "2026-12-08T10:15:05.906Z"
       }
     ],
     "Infisical/infisical": [
@@ -1383,6 +1423,10 @@
       {
         "stars": 33028,
         "at": "2026-12-07T21:30:51.635Z"
+      },
+      {
+        "stars": 33267,
+        "at": "2026-12-08T10:15:05.907Z"
       }
     ],
     "TauricResearch/TradingAgents": [
@@ -1437,6 +1481,10 @@
       {
         "stars": 46259,
         "at": "2026-12-07T21:30:52.401Z"
+      },
+      {
+        "stars": 46338,
+        "at": "2026-12-08T10:15:06.743Z"
       }
     ],
     "anthropics/formal-math": [
@@ -1471,6 +1519,10 @@
       {
         "stars": 2220,
         "at": "2026-12-07T21:30:52.456Z"
+      },
+      {
+        "stars": 2270,
+        "at": "2026-12-08T10:15:06.709Z"
       }
     ],
     "VoltAgent/awesome-design-md": [
@@ -1505,6 +1557,10 @@
       {
         "stars": 136742,
         "at": "2026-12-07T21:30:52.441Z"
+      },
+      {
+        "stars": 137134,
+        "at": "2026-12-08T10:15:06.714Z"
       }
     ],
     "yc-software/qm": [
@@ -1569,6 +1625,10 @@
       {
         "stars": 163038,
         "at": "2026-12-07T21:30:52.437Z"
+      },
+      {
+        "stars": 165068,
+        "at": "2026-12-08T10:15:06.775Z"
       }
     ],
     "BitterSecurity/Decepticon": [
@@ -1587,6 +1647,10 @@
       {
         "stars": 8449,
         "at": "2026-12-07T21:30:52.427Z"
+      },
+      {
+        "stars": 8847,
+        "at": "2026-12-08T10:15:06.764Z"
       }
     ],
     "Niko1221/Strata": [
@@ -1613,6 +1677,10 @@
       {
         "stars": 56051,
         "at": "2026-12-07T21:30:51.646Z"
+      },
+      {
+        "stars": 57097,
+        "at": "2026-12-08T10:15:05.851Z"
       }
     ],
     "Alishahryar1/free-claude-code": [
@@ -1649,6 +1717,10 @@
       {
         "stars": 24994,
         "at": "2026-12-07T21:30:51.652Z"
+      },
+      {
+        "stars": 25096,
+        "at": "2026-12-08T10:15:05.850Z"
       }
     ],
     "ggml-org/llama.cpp": [
@@ -1685,6 +1757,10 @@
       {
         "stars": 82073,
         "at": "2026-12-07T21:30:51.665Z"
+      },
+      {
+        "stars": 82326,
+        "at": "2026-12-08T10:15:05.893Z"
       }
     ],
     "ArnasDon/wacrm": [
@@ -1745,6 +1821,10 @@
       {
         "stars": 8605,
         "at": "2026-12-07T21:30:51.656Z"
+      },
+      {
+        "stars": 9497,
+        "at": "2026-12-08T10:15:05.942Z"
       }
     ],
     "kunkundi/crossdesk": [
@@ -1763,6 +1843,10 @@
       {
         "stars": 12368,
         "at": "2026-12-07T21:30:53.260Z"
+      },
+      {
+        "stars": 12615,
+        "at": "2026-12-08T10:15:07.564Z"
       }
     ],
     "jesdga95/basalt": [
@@ -1777,42 +1861,70 @@
       {
         "stars": 3971,
         "at": "2026-12-07T21:30:51.620Z"
+      },
+      {
+        "stars": 4318,
+        "at": "2026-12-08T10:15:05.851Z"
       }
     ],
     "lukasz-madon/awesome-remote-job": [
       {
         "stars": 54109,
         "at": "2026-12-07T21:30:51.620Z"
+      },
+      {
+        "stars": 54897,
+        "at": "2026-12-08T10:15:05.872Z"
       }
     ],
     "magnitudedev/magnitude": [
       {
         "stars": 11633,
         "at": "2026-12-07T21:30:51.665Z"
+      },
+      {
+        "stars": 12304,
+        "at": "2026-12-08T10:15:05.836Z"
       }
     ],
     "jackwener/OpenCLI": [
       {
         "stars": 32138,
         "at": "2026-12-07T21:30:52.419Z"
+      },
+      {
+        "stars": 32499,
+        "at": "2026-12-08T10:15:06.702Z"
       }
     ],
     "avelino/awesome-go": [
       {
         "stars": 198159,
         "at": "2026-12-07T21:30:52.423Z"
+      },
+      {
+        "stars": 198373,
+        "at": "2026-12-08T10:15:06.726Z"
       }
     ],
     "tt-a1i/archify": [
       {
         "stars": 105324,
         "at": "2026-12-07T21:30:52.432Z"
+      },
+      {
+        "stars": 106044,
+        "at": "2026-12-08T10:15:06.736Z"
       }
     ],
     "flectar/mail": [
       {
         "stars": 2895,
         "at": "2026-12-07T21:30:52.502Z"
+      },
+      {
+        "stars": 3401,
+        "at": "2026-12-08T10:15:06.732Z"
       }
     ]
   },
