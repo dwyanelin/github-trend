@@ -534,7 +534,7 @@
     },
     "langbot-app/LangBot": {
       "fullName": "langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "url": "https://github.com/langbot-app/LangBot",
       "firstSeenAt": "2026-12-10T02:36:21.284Z"
@@ -559,14 +559,59 @@
       "language": "Go",
       "url": "https://github.com/Asymptote-Labs/agent-beacon",
       "firstSeenAt": "2026-12-10T02:36:22.970Z"
+    },
+    "MiniMax-AI/minimax-code": {
+      "fullName": "MiniMax-AI/minimax-code",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "language": "TypeScript",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "firstSeenAt": "2026-12-10T19:20:01.926Z"
+    },
+    "koala73/worldmonitor": {
+      "fullName": "koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "url": "https://github.com/koala73/worldmonitor",
+      "firstSeenAt": "2026-12-10T19:20:01.940Z"
+    },
+    "zed-industries/gpui": {
+      "fullName": "zed-industries/gpui",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "language": "Rust",
+      "url": "https://github.com/zed-industries/gpui",
+      "firstSeenAt": "2026-12-10T19:20:01.952Z"
+    },
+    "forcedotcom/sf-skills": {
+      "fullName": "forcedotcom/sf-skills",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "language": "Python",
+      "url": "https://github.com/forcedotcom/sf-skills",
+      "firstSeenAt": "2026-12-10T19:20:01.981Z"
+    },
+    "NousResearch/hermes-agent": {
+      "fullName": "NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "firstSeenAt": "2026-12-10T19:20:02.019Z"
+    },
+    "laravel/rust-framework": {
+      "fullName": "laravel/rust-framework",
+      "description": "Laravel is a web application framework for building ambitious applications. This is the framework implementation in Rust.",
+      "language": "Rust",
+      "url": "https://github.com/laravel/rust-framework",
+      "firstSeenAt": "2026-12-10T19:20:03.656Z"
+    },
+    "laravel/rust": {
+      "fullName": "laravel/rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "language": "TypeScript",
+      "url": "https://github.com/laravel/rust",
+      "firstSeenAt": "2026-12-10T19:20:03.677Z"
     }
   },
   "snapshots": {
     "meta/astryx": [
-      {
-        "stars": 34674,
-        "at": "2026-12-03T17:55:53.356Z"
-      },
       {
         "stars": 34836,
         "at": "2026-12-04T10:08:50.743Z"
@@ -574,19 +619,11 @@
     ],
     "we-promise/sure": [
       {
-        "stars": 18970,
-        "at": "2026-12-03T17:55:53.295Z"
-      },
-      {
         "stars": 19072,
         "at": "2026-12-04T10:08:50.752Z"
       }
     ],
     "GoogleChrome/modern-web-guidance-src": [
-      {
-        "stars": 12493,
-        "at": "2026-12-03T17:55:52.410Z"
-      },
       {
         "stars": 12577,
         "at": "2026-12-04T10:08:49.918Z"
@@ -594,19 +631,11 @@
     ],
     "pookjw/HermesEnabler": [
       {
-        "stars": 2776,
-        "at": "2026-12-03T17:55:53.224Z"
-      },
-      {
         "stars": 2793,
         "at": "2026-12-04T10:08:50.734Z"
       }
     ],
     "alibaba/open-code-review": [
-      {
-        "stars": 58018,
-        "at": "2026-12-03T17:55:52.380Z"
-      },
       {
         "stars": 58164,
         "at": "2026-12-04T10:08:49.957Z"
@@ -614,29 +643,17 @@
     ],
     "backnotprop/plannotator": [
       {
-        "stars": 16322,
-        "at": "2026-12-03T17:55:52.366Z"
-      },
-      {
         "stars": 16443,
         "at": "2026-12-04T10:08:49.918Z"
       }
     ],
     "tradermonty/claude-trading-skills": [
       {
-        "stars": 9616,
-        "at": "2026-12-03T17:55:53.262Z"
-      },
-      {
         "stars": 9699,
         "at": "2026-12-04T10:08:50.981Z"
       }
     ],
     "ChromeDevTools/chrome-devtools-mcp": [
-      {
-        "stars": 60335,
-        "at": "2026-12-03T17:55:53.302Z"
-      },
       {
         "stars": 60436,
         "at": "2026-12-04T10:08:50.734Z"
@@ -688,29 +705,17 @@
     ],
     "ag-ui-protocol/ag-ui": [
       {
-        "stars": 22555,
-        "at": "2026-12-03T17:55:53.243Z"
-      },
-      {
         "stars": 22598,
         "at": "2026-12-04T10:08:50.777Z"
       }
     ],
     "dream-num/univer": [
       {
-        "stars": 32473,
-        "at": "2026-12-03T17:55:53.291Z"
-      },
-      {
         "stars": 32529,
         "at": "2026-12-04T10:08:50.725Z"
       }
     ],
     "elementalsouls/Claude-BugHunter": [
-      {
-        "stars": 34190,
-        "at": "2026-12-03T17:55:51.519Z"
-      },
       {
         "stars": 34942,
         "at": "2026-12-04T10:08:49.122Z"
@@ -745,10 +750,6 @@
       }
     ],
     "google-labs-code/stitch-skills": [
-      {
-        "stars": 16045,
-        "at": "2026-12-03T17:55:52.392Z"
-      },
       {
         "stars": 16338,
         "at": "2026-12-04T10:08:49.929Z"
@@ -791,10 +792,6 @@
       }
     ],
     "mvanhorn/last30days-skill": [
-      {
-        "stars": 80103,
-        "at": "2026-12-03T17:55:51.497Z"
-      },
       {
         "stars": 80469,
         "at": "2026-12-04T10:08:49.108Z"
@@ -850,19 +847,11 @@
     ],
     "kajisho5/ffmpeg-skill": [
       {
-        "stars": 13960,
-        "at": "2026-12-03T17:55:53.275Z"
-      },
-      {
         "stars": 14135,
         "at": "2026-12-04T10:08:50.675Z"
       }
     ],
     "obra/superpowers": [
-      {
-        "stars": 332104,
-        "at": "2026-12-03T17:55:51.518Z"
-      },
       {
         "stars": 332537,
         "at": "2026-12-04T10:08:49.108Z"
@@ -905,10 +894,6 @@
       }
     ],
     "cursor/plugins": [
-      {
-        "stars": 21324,
-        "at": "2026-12-03T17:55:51.532Z"
-      },
       {
         "stars": 21499,
         "at": "2026-12-04T10:08:49.175Z"
@@ -960,23 +945,19 @@
       {
         "stars": 22795,
         "at": "2026-12-10T02:36:22.925Z"
+      },
+      {
+        "stars": 23035,
+        "at": "2026-12-10T19:20:03.673Z"
       }
     ],
     "jingyaogong/minimind": [
-      {
-        "stars": 75228,
-        "at": "2026-12-03T17:55:51.513Z"
-      },
       {
         "stars": 75499,
         "at": "2026-12-04T10:08:49.137Z"
       }
     ],
     "HKUDS/CLI-Anything": [
-      {
-        "stars": 70406,
-        "at": "2026-12-03T17:55:51.514Z"
-      },
       {
         "stars": 70791,
         "at": "2026-12-04T10:08:49.115Z"
@@ -992,29 +973,17 @@
     ],
     "openvinotoolkit/openvino": [
       {
-        "stars": 13717,
-        "at": "2026-12-03T17:55:51.538Z"
-      },
-      {
         "stars": 13791,
         "at": "2026-12-04T10:08:49.163Z"
       }
     ],
     "nginx/nginx": [
       {
-        "stars": 34335,
-        "at": "2026-12-03T17:55:51.574Z"
-      },
-      {
         "stars": 34406,
         "at": "2026-12-04T10:08:49.152Z"
       }
     ],
     "cathrynlavery/diagram-design": [
-      {
-        "stars": 78447,
-        "at": "2026-12-03T17:55:51.493Z"
-      },
       {
         "stars": 78906,
         "at": "2026-12-04T10:08:49.121Z"
@@ -1066,19 +1035,11 @@
     ],
     "firecrawl/firecrawl": [
       {
-        "stars": 216082,
-        "at": "2026-12-03T17:55:51.530Z"
-      },
-      {
         "stars": 216589,
         "at": "2026-12-04T10:08:49.153Z"
       }
     ],
     "zhouxiaoka/autoclip": [
-      {
-        "stars": 21488,
-        "at": "2026-12-03T17:55:52.403Z"
-      },
       {
         "stars": 21900,
         "at": "2026-12-04T10:08:49.960Z"
@@ -1130,19 +1091,11 @@
     ],
     "XiaoYouChR/Ghost-Downloader-3": [
       {
-        "stars": 24151,
-        "at": "2026-12-03T17:55:52.403Z"
-      },
-      {
         "stars": 24577,
         "at": "2026-12-04T10:08:49.953Z"
       }
     ],
     "mjmirza/app-store-compliance": [
-      {
-        "stars": 10890,
-        "at": "2026-12-03T17:55:52.403Z"
-      },
       {
         "stars": 11095,
         "at": "2026-12-04T10:08:49.943Z"
@@ -1158,19 +1111,11 @@
     ],
     "Tracer-Cloud/opensre": [
       {
-        "stars": 17943,
-        "at": "2026-12-03T17:55:52.402Z"
-      },
-      {
         "stars": 18150,
         "at": "2026-12-04T10:08:49.929Z"
       }
     ],
     "toeverything/AFFiNE": [
-      {
-        "stars": 82043,
-        "at": "2026-12-03T17:55:52.443Z"
-      },
       {
         "stars": 82301,
         "at": "2026-12-04T10:08:49.943Z"
@@ -1186,29 +1131,17 @@
     ],
     "n8n-io/nod": [
       {
-        "stars": 6477,
-        "at": "2026-12-03T17:55:52.408Z"
-      },
-      {
         "stars": 6662,
         "at": "2026-12-04T10:08:49.883Z"
       }
     ],
     "obsidianmd/obsidian-skills": [
       {
-        "stars": 56039,
-        "at": "2026-12-03T17:55:53.263Z"
-      },
-      {
         "stars": 56194,
         "at": "2026-12-04T10:08:50.734Z"
       }
     ],
     "jiwoochris/artex-global": [
-      {
-        "stars": 5745,
-        "at": "2026-12-03T17:55:53.243Z"
-      },
       {
         "stars": 5903,
         "at": "2026-12-04T10:08:50.807Z"
@@ -1264,6 +1197,10 @@
       {
         "stars": 22586,
         "at": "2026-12-10T02:36:22.109Z"
+      },
+      {
+        "stars": 22848,
+        "at": "2026-12-10T19:20:02.808Z"
       }
     ],
     "ravindu644/Droidspaces-OSS": [
@@ -1324,6 +1261,10 @@
       {
         "stars": 92278,
         "at": "2026-12-10T02:36:22.126Z"
+      },
+      {
+        "stars": 92311,
+        "at": "2026-12-10T19:20:02.834Z"
       }
     ],
     "thesysdev/openui": [
@@ -1374,6 +1315,10 @@
       {
         "stars": 22110,
         "at": "2026-12-10T02:36:22.104Z"
+      },
+      {
+        "stars": 22394,
+        "at": "2026-12-10T19:20:02.808Z"
       }
     ],
     "Infisical/infisical": [
@@ -1424,6 +1369,10 @@
       {
         "stars": 33534,
         "at": "2026-12-10T02:36:22.922Z"
+      },
+      {
+        "stars": 33620,
+        "at": "2026-12-10T19:20:03.657Z"
       }
     ],
     "TauricResearch/TradingAgents": [
@@ -1590,6 +1539,10 @@
       {
         "stars": 138209,
         "at": "2026-12-10T02:36:22.106Z"
+      },
+      {
+        "stars": 138612,
+        "at": "2026-12-10T19:20:02.808Z"
       }
     ],
     "yc-software/qm": [
@@ -1670,6 +1623,10 @@
       {
         "stars": 169755,
         "at": "2026-12-10T02:36:22.120Z"
+      },
+      {
+        "stars": 172382,
+        "at": "2026-12-10T19:20:02.834Z"
       }
     ],
     "BitterSecurity/Decepticon": [
@@ -1704,6 +1661,10 @@
       {
         "stars": 10025,
         "at": "2026-12-10T02:36:21.287Z"
+      },
+      {
+        "stars": 10536,
+        "at": "2026-12-10T19:20:03.884Z"
       }
     ],
     "Niko1221/Strata": [
@@ -1738,6 +1699,10 @@
       {
         "stars": 58948,
         "at": "2026-12-10T02:36:22.103Z"
+      },
+      {
+        "stars": 59673,
+        "at": "2026-12-10T19:20:02.808Z"
       }
     ],
     "Alishahryar1/free-claude-code": [
@@ -1790,6 +1755,10 @@
       {
         "stars": 25289,
         "at": "2026-12-10T02:36:22.086Z"
+      },
+      {
+        "stars": 25359,
+        "at": "2026-12-10T19:20:02.854Z"
       }
     ],
     "ggml-org/llama.cpp": [
@@ -1842,6 +1811,10 @@
       {
         "stars": 82909,
         "at": "2026-12-10T02:36:21.306Z"
+      },
+      {
+        "stars": 83155,
+        "at": "2026-12-10T19:20:03.626Z"
       }
     ],
     "ArnasDon/wacrm": [
@@ -1868,6 +1841,10 @@
       {
         "stars": 4120,
         "at": "2026-12-10T02:36:22.892Z"
+      },
+      {
+        "stars": 4286,
+        "at": "2026-12-10T19:20:03.595Z"
       }
     ],
     "figma/mcp-server-guide": [
@@ -1882,6 +1859,10 @@
       {
         "stars": 2530,
         "at": "2026-12-10T02:36:22.931Z"
+      },
+      {
+        "stars": 2562,
+        "at": "2026-12-10T19:20:03.670Z"
       }
     ],
     "debpalash/VoiceStudio": [
@@ -1986,6 +1967,10 @@
       {
         "stars": 5161,
         "at": "2026-12-10T02:36:22.108Z"
+      },
+      {
+        "stars": 5579,
+        "at": "2026-12-10T19:20:02.807Z"
       }
     ],
     "lukasz-madon/awesome-remote-job": [
@@ -2018,6 +2003,10 @@
       {
         "stars": 14957,
         "at": "2026-12-10T02:36:21.303Z"
+      },
+      {
+        "stars": 16160,
+        "at": "2026-12-10T19:20:01.941Z"
       }
     ],
     "jackwener/OpenCLI": [
@@ -2060,6 +2049,10 @@
       {
         "stars": 106955,
         "at": "2026-12-10T02:36:22.908Z"
+      },
+      {
+        "stars": 107360,
+        "at": "2026-12-10T19:20:03.626Z"
       }
     ],
     "flectar/mail": [
@@ -2118,6 +2111,10 @@
       {
         "stars": 79239,
         "at": "2026-12-10T02:36:22.104Z"
+      },
+      {
+        "stars": 79386,
+        "at": "2026-12-10T19:20:02.816Z"
       }
     ],
     "prettier/prettier": [
@@ -2208,6 +2205,10 @@
       {
         "stars": 35436,
         "at": "2026-12-10T02:36:21.268Z"
+      },
+      {
+        "stars": 35787,
+        "at": "2026-12-10T19:20:01.958Z"
       }
     ],
     "ethanplusai/sellbird": [
@@ -2220,24 +2221,40 @@
       {
         "stars": 68450,
         "at": "2026-12-10T02:36:21.273Z"
+      },
+      {
+        "stars": 69551,
+        "at": "2026-12-10T19:20:02.035Z"
       }
     ],
     "langbot-app/LangBot": [
       {
         "stars": 20698,
         "at": "2026-12-10T02:36:21.284Z"
+      },
+      {
+        "stars": 21552,
+        "at": "2026-12-10T19:20:01.933Z"
       }
     ],
     "PurpleDoubleD/locally-uncensored": [
       {
         "stars": 6417,
         "at": "2026-12-10T02:36:21.312Z"
+      },
+      {
+        "stars": 7131,
+        "at": "2026-12-10T19:20:02.828Z"
       }
     ],
     "XiaomingX/ai-money-maker-handbook": [
       {
         "stars": 9839,
         "at": "2026-12-10T02:36:22.104Z"
+      },
+      {
+        "stars": 10846,
+        "at": "2026-12-10T19:20:01.906Z"
       }
     ],
     "Asymptote-Labs/agent-beacon": [
@@ -2245,10 +2262,51 @@
         "stars": 4358,
         "at": "2026-12-10T02:36:22.970Z"
       }
+    ],
+    "MiniMax-AI/minimax-code": [
+      {
+        "stars": 2919,
+        "at": "2026-12-10T19:20:01.926Z"
+      }
+    ],
+    "koala73/worldmonitor": [
+      {
+        "stars": 92166,
+        "at": "2026-12-10T19:20:01.940Z"
+      }
+    ],
+    "zed-industries/gpui": [
+      {
+        "stars": 4385,
+        "at": "2026-12-10T19:20:01.952Z"
+      }
+    ],
+    "forcedotcom/sf-skills": [
+      {
+        "stars": 1305,
+        "at": "2026-12-10T19:20:01.981Z"
+      }
+    ],
+    "NousResearch/hermes-agent": [
+      {
+        "stars": 270113,
+        "at": "2026-12-10T19:20:02.019Z"
+      }
+    ],
+    "laravel/rust-framework": [
+      {
+        "stars": 1207,
+        "at": "2026-12-10T19:20:03.657Z"
+      }
+    ],
+    "laravel/rust": [
+      {
+        "stars": 3102,
+        "at": "2026-12-10T19:20:03.677Z"
+      }
     ]
   },
   "sentAlerts": {
-    "elementalsouls/Claude-BugHunter|24h": "2026-12-03T17:55:53.780Z",
     "elementalsouls/Claude-BugHunter|72h": "2026-12-04T10:08:51.282Z",
     "firecrawl/firecrawl|24h": "2026-12-04T10:08:51.282Z",
     "VoltAgent/awesome-design-md|24h": "2026-12-06T01:31:48.093Z",
