@@ -1,12 +1,5 @@
 {
   "repos": {
-    "ChromeDevTools/chrome-devtools-mcp": {
-      "fullName": "ChromeDevTools/chrome-devtools-mcp",
-      "description": "Chrome DevTools for coding agents",
-      "language": "TypeScript",
-      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "firstSeenAt": "2026-11-13T11:57:14.071Z"
-    },
     "mvanhorn/last30days-skill": {
       "fullName": "mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -27,20 +20,6 @@
       "language": "TypeScript",
       "url": "https://github.com/cursor/plugins",
       "firstSeenAt": "2026-11-17T12:52:02.214Z"
-    },
-    "cathrynlavery/diagram-design": {
-      "fullName": "cathrynlavery/diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "firstSeenAt": "2026-11-19T12:36:13.504Z"
-    },
-    "zhouxiaoka/autoclip": {
-      "fullName": "zhouxiaoka/autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "firstSeenAt": "2026-11-19T12:36:14.432Z"
     },
     "andrewyng/openworker": {
       "fullName": "andrewyng/openworker",
@@ -69,13 +48,6 @@
       "language": "TypeScript",
       "url": "https://github.com/Infisical/infisical",
       "firstSeenAt": "2026-12-04T20:28:40.091Z"
-    },
-    "p-e-w/heretic": {
-      "fullName": "p-e-w/heretic",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "language": "Python",
-      "url": "https://github.com/p-e-w/heretic",
-      "firstSeenAt": "2026-12-04T20:28:41.302Z"
     },
     "anthropics/formal-math": {
       "fullName": "anthropics/formal-math",
@@ -196,20 +168,6 @@
       "url": "https://github.com/ruvnet/ruflo",
       "firstSeenAt": "2026-12-08T23:16:09.024Z"
     },
-    "rohitg00/ai-engineering-from-scratch": {
-      "fullName": "rohitg00/ai-engineering-from-scratch",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "language": "Python",
-      "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
-      "firstSeenAt": "2026-12-08T23:16:09.038Z"
-    },
-    "fluxcd/flux2": {
-      "fullName": "fluxcd/flux2",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "language": "Go",
-      "url": "https://github.com/fluxcd/flux2",
-      "firstSeenAt": "2026-12-08T23:16:09.049Z"
-    },
     "elastic/elasticsearch": {
       "fullName": "elastic/elasticsearch",
       "description": "Free and Open Source, Distributed, RESTful Search Engine",
@@ -217,61 +175,12 @@
       "url": "https://github.com/elastic/elasticsearch",
       "firstSeenAt": "2026-12-08T23:16:09.055Z"
     },
-    "prettier/prettier": {
-      "fullName": "prettier/prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "language": "JavaScript",
-      "url": "https://github.com/prettier/prettier",
-      "firstSeenAt": "2026-12-08T23:16:09.084Z"
-    },
-    "nodejs/node": {
-      "fullName": "nodejs/node",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "language": "JavaScript",
-      "url": "https://github.com/nodejs/node",
-      "firstSeenAt": "2026-12-08T23:16:09.093Z"
-    },
-    "helm/helm": {
-      "fullName": "helm/helm",
-      "description": "The Kubernetes Package Manager",
-      "language": "Go",
-      "url": "https://github.com/helm/helm",
-      "firstSeenAt": "2026-12-08T23:16:09.098Z"
-    },
-    "zeux/meshoptimizer": {
-      "fullName": "zeux/meshoptimizer",
-      "description": "Mesh optimization library that makes meshes smaller and faster to render",
-      "language": "C++",
-      "url": "https://github.com/zeux/meshoptimizer",
-      "firstSeenAt": "2026-12-08T23:16:09.887Z"
-    },
-    "prometheus/prometheus": {
-      "fullName": "prometheus/prometheus",
-      "description": "The Prometheus monitoring system and time series database.",
-      "language": "Go",
-      "url": "https://github.com/prometheus/prometheus",
-      "firstSeenAt": "2026-12-08T23:16:09.887Z"
-    },
-    "goharbor/harbor": {
-      "fullName": "goharbor/harbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "language": "Go",
-      "url": "https://github.com/goharbor/harbor",
-      "firstSeenAt": "2026-12-08T23:16:09.908Z"
-    },
     "rancher/rancher": {
       "fullName": "rancher/rancher",
       "description": "Complete container management platform",
       "language": "Go",
       "url": "https://github.com/rancher/rancher",
       "firstSeenAt": "2026-12-08T23:16:09.925Z"
-    },
-    "grafana/loki": {
-      "fullName": "grafana/loki",
-      "description": "Like Prometheus, but for logs.",
-      "language": "Go",
-      "url": "https://github.com/grafana/loki",
-      "firstSeenAt": "2026-12-08T23:16:09.972Z"
     },
     "mksglu/context-mode": {
       "fullName": "mksglu/context-mode",
@@ -552,20 +461,52 @@
       "language": "JavaScript",
       "url": "https://github.com/openai/plugins",
       "firstSeenAt": "2026-12-16T03:31:58.723Z"
+    },
+    "jamwithai/production-agentic-rag-course": {
+      "fullName": "jamwithai/production-agentic-rag-course",
+      "description": "",
+      "language": "Python",
+      "url": "https://github.com/jamwithai/production-agentic-rag-course",
+      "firstSeenAt": "2026-12-16T15:09:40.023Z"
+    },
+    "shanraisshan/claude-code-best-practice": {
+      "fullName": "shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "firstSeenAt": "2026-12-16T15:09:40.035Z"
+    },
+    "Zaneris/passenger": {
+      "fullName": "Zaneris/passenger",
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "language": "C#",
+      "url": "https://github.com/Zaneris/passenger",
+      "firstSeenAt": "2026-12-16T15:09:40.048Z"
+    },
+    "vllm-project/vllm-ascend": {
+      "fullName": "vllm-project/vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "firstSeenAt": "2026-12-16T15:09:40.073Z"
+    },
+    "gofiber/fiber": {
+      "fullName": "gofiber/fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "url": "https://github.com/gofiber/fiber",
+      "firstSeenAt": "2026-12-16T15:09:40.880Z"
+    },
+    "aquasecurity/trivy": {
+      "fullName": "aquasecurity/trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "url": "https://github.com/aquasecurity/trivy",
+      "firstSeenAt": "2026-12-16T15:09:40.891Z"
     }
   },
   "snapshots": {
-    "ChromeDevTools/chrome-devtools-mcp": [
-      {
-        "stars": 62515,
-        "at": "2026-12-09T10:17:21.232Z"
-      }
-    ],
     "mvanhorn/last30days-skill": [
-      {
-        "stars": 82594,
-        "at": "2026-12-09T10:17:23.013Z"
-      },
       {
         "stars": 82868,
         "at": "2026-12-10T02:36:22.907Z"
@@ -579,10 +520,6 @@
     ],
     "cursor/plugins": [
       {
-        "stars": 22656,
-        "at": "2026-12-09T10:17:23.953Z"
-      },
-      {
         "stars": 22795,
         "at": "2026-12-10T02:36:22.925Z"
       },
@@ -595,23 +532,7 @@
         "at": "2026-12-11T10:00:12.717Z"
       }
     ],
-    "cathrynlavery/diagram-design": [
-      {
-        "stars": 80971,
-        "at": "2026-12-09T10:17:23.927Z"
-      }
-    ],
-    "zhouxiaoka/autoclip": [
-      {
-        "stars": 23521,
-        "at": "2026-12-09T10:17:22.994Z"
-      }
-    ],
     "andrewyng/openworker": [
-      {
-        "stars": 22377,
-        "at": "2026-12-09T10:17:22.990Z"
-      },
       {
         "stars": 22586,
         "at": "2026-12-10T02:36:22.109Z"
@@ -647,10 +568,6 @@
     ],
     "bitcoin/bitcoin": [
       {
-        "stars": 92243,
-        "at": "2026-12-09T10:17:22.972Z"
-      },
-      {
         "stars": 92278,
         "at": "2026-12-10T02:36:22.126Z"
       },
@@ -672,10 +589,6 @@
       }
     ],
     "thesysdev/openui": [
-      {
-        "stars": 21864,
-        "at": "2026-12-09T10:17:21.216Z"
-      },
       {
         "stars": 22110,
         "at": "2026-12-10T02:36:22.104Z"
@@ -711,10 +624,6 @@
     ],
     "Infisical/infisical": [
       {
-        "stars": 33446,
-        "at": "2026-12-09T10:17:23.888Z"
-      },
-      {
         "stars": 33534,
         "at": "2026-12-10T02:36:22.922Z"
       },
@@ -743,27 +652,13 @@
         "at": "2026-12-14T06:10:17.455Z"
       }
     ],
-    "p-e-w/heretic": [
-      {
-        "stars": 46503,
-        "at": "2026-12-09T10:17:22.955Z"
-      }
-    ],
     "anthropics/formal-math": [
-      {
-        "stars": 2346,
-        "at": "2026-12-09T10:17:23.004Z"
-      },
       {
         "stars": 2384,
         "at": "2026-12-10T02:36:22.913Z"
       }
     ],
     "VoltAgent/awesome-design-md": [
-      {
-        "stars": 137853,
-        "at": "2026-12-09T10:17:22.972Z"
-      },
       {
         "stars": 138209,
         "at": "2026-12-10T02:36:22.106Z"
@@ -794,10 +689,6 @@
       }
     ],
     "stablyai/orca": [
-      {
-        "stars": 168108,
-        "at": "2026-12-09T10:17:23.032Z"
-      },
       {
         "stars": 169755,
         "at": "2026-12-10T02:36:22.120Z"
@@ -833,13 +724,13 @@
       {
         "stars": 186468,
         "at": "2026-12-16T03:31:58.708Z"
+      },
+      {
+        "stars": 188128,
+        "at": "2026-12-16T15:09:41.791Z"
       }
     ],
     "BitterSecurity/Decepticon": [
-      {
-        "stars": 9446,
-        "at": "2026-12-09T10:17:22.088Z"
-      },
       {
         "stars": 10025,
         "at": "2026-12-10T02:36:21.287Z"
@@ -875,6 +766,10 @@
       {
         "stars": 16349,
         "at": "2026-12-16T03:31:57.894Z"
+      },
+      {
+        "stars": 17373,
+        "at": "2026-12-16T15:09:40.048Z"
       }
     ],
     "Niko1221/Strata": [
@@ -917,10 +812,6 @@
     ],
     "jundot/omlx": [
       {
-        "stars": 25214,
-        "at": "2026-12-09T10:17:22.974Z"
-      },
-      {
         "stars": 25289,
         "at": "2026-12-10T02:36:22.086Z"
       },
@@ -950,10 +841,6 @@
       }
     ],
     "unslothai/unsloth": [
-      {
-        "stars": 82659,
-        "at": "2026-12-09T10:17:22.088Z"
-      },
       {
         "stars": 82909,
         "at": "2026-12-10T02:36:21.306Z"
@@ -1011,6 +898,10 @@
       {
         "stars": 4566,
         "at": "2026-12-12T23:47:22.874Z"
+      },
+      {
+        "stars": 4885,
+        "at": "2026-12-16T15:09:41.802Z"
       }
     ],
     "figma/mcp-server-guide": [
@@ -1033,10 +924,6 @@
     ],
     "RinDig/icm-architect": [
       {
-        "stars": 10345,
-        "at": "2026-12-09T10:17:21.196Z"
-      },
-      {
         "stars": 11817,
         "at": "2026-12-13T12:16:46.644Z"
       },
@@ -1051,23 +938,19 @@
       {
         "stars": 12793,
         "at": "2026-12-16T03:31:58.726Z"
+      },
+      {
+        "stars": 12913,
+        "at": "2026-12-16T15:09:41.757Z"
       }
     ],
     "kunkundi/crossdesk": [
-      {
-        "stars": 12947,
-        "at": "2026-12-09T10:17:23.098Z"
-      },
       {
         "stars": 13117,
         "at": "2026-12-10T02:36:22.961Z"
       }
     ],
     "jesdga95/basalt": [
-      {
-        "stars": 4833,
-        "at": "2026-12-09T10:17:22.034Z"
-      },
       {
         "stars": 5161,
         "at": "2026-12-10T02:36:22.108Z"
@@ -1103,13 +986,13 @@
       {
         "stars": 7452,
         "at": "2026-12-16T03:31:58.741Z"
+      },
+      {
+        "stars": 7608,
+        "at": "2026-12-16T15:09:40.866Z"
       }
     ],
     "magnitudedev/magnitude": [
-      {
-        "stars": 13871,
-        "at": "2026-12-09T10:17:22.186Z"
-      },
       {
         "stars": 14957,
         "at": "2026-12-10T02:36:21.303Z"
@@ -1145,13 +1028,13 @@
       {
         "stars": 20621,
         "at": "2026-12-16T03:31:58.719Z"
+      },
+      {
+        "stars": 20959,
+        "at": "2026-12-16T15:09:40.912Z"
       }
     ],
     "jackwener/OpenCLI": [
-      {
-        "stars": 32970,
-        "at": "2026-12-09T10:17:22.055Z"
-      },
       {
         "stars": 33188,
         "at": "2026-12-12T05:24:48.130Z"
@@ -1203,31 +1086,11 @@
     ],
     "ruvnet/ruflo": [
       {
-        "stars": 83603,
-        "at": "2026-12-09T10:17:21.220Z"
-      },
-      {
         "stars": 83838,
         "at": "2026-12-10T02:36:21.287Z"
       }
     ],
-    "rohitg00/ai-engineering-from-scratch": [
-      {
-        "stars": 82719,
-        "at": "2026-12-09T10:17:21.184Z"
-      }
-    ],
-    "fluxcd/flux2": [
-      {
-        "stars": 8782,
-        "at": "2026-12-09T10:17:21.231Z"
-      }
-    ],
     "elastic/elasticsearch": [
-      {
-        "stars": 79183,
-        "at": "2026-12-09T10:17:21.231Z"
-      },
       {
         "stars": 79239,
         "at": "2026-12-10T02:36:22.104Z"
@@ -1241,56 +1104,10 @@
         "at": "2026-12-11T10:00:11.790Z"
       }
     ],
-    "prettier/prettier": [
-      {
-        "stars": 52803,
-        "at": "2026-12-09T10:17:21.254Z"
-      }
-    ],
-    "nodejs/node": [
-      {
-        "stars": 123796,
-        "at": "2026-12-09T10:17:21.207Z"
-      }
-    ],
-    "helm/helm": [
-      {
-        "stars": 30815,
-        "at": "2026-12-09T10:17:21.231Z"
-      }
-    ],
-    "zeux/meshoptimizer": [
-      {
-        "stars": 9392,
-        "at": "2026-12-09T10:17:22.008Z"
-      }
-    ],
-    "prometheus/prometheus": [
-      {
-        "stars": 68489,
-        "at": "2026-12-09T10:17:22.063Z"
-      }
-    ],
-    "goharbor/harbor": [
-      {
-        "stars": 30141,
-        "at": "2026-12-09T10:17:22.130Z"
-      }
-    ],
     "rancher/rancher": [
-      {
-        "stars": 26288,
-        "at": "2026-12-09T10:17:22.114Z"
-      },
       {
         "stars": 26386,
         "at": "2026-12-10T02:36:21.322Z"
-      }
-    ],
-    "grafana/loki": [
-      {
-        "stars": 29612,
-        "at": "2026-12-09T10:17:22.189Z"
       }
     ],
     "mksglu/context-mode": [
@@ -1329,6 +1146,10 @@
       {
         "stars": 41297,
         "at": "2026-12-16T03:31:57.847Z"
+      },
+      {
+        "stars": 41650,
+        "at": "2026-12-16T15:09:40.860Z"
       }
     ],
     "ethanplusai/sellbird": [
@@ -1377,6 +1198,10 @@
       {
         "stars": 73741,
         "at": "2026-12-16T03:31:58.771Z"
+      },
+      {
+        "stars": 73921,
+        "at": "2026-12-16T15:09:41.829Z"
       }
     ],
     "langbot-app/LangBot": [
@@ -1415,6 +1240,10 @@
       {
         "stars": 25096,
         "at": "2026-12-16T03:31:58.664Z"
+      },
+      {
+        "stars": 25223,
+        "at": "2026-12-16T15:09:40.906Z"
       }
     ],
     "PurpleDoubleD/locally-uncensored": [
@@ -1449,6 +1278,10 @@
       {
         "stars": 9400,
         "at": "2026-12-16T03:31:58.721Z"
+      },
+      {
+        "stars": 9546,
+        "at": "2026-12-16T15:09:40.948Z"
       }
     ],
     "XiaomingX/ai-money-maker-handbook": [
@@ -1487,6 +1320,10 @@
       {
         "stars": 3389,
         "at": "2026-12-12T05:24:46.233Z"
+      },
+      {
+        "stars": 3663,
+        "at": "2026-12-16T15:09:40.941Z"
       }
     ],
     "koala73/worldmonitor": [
@@ -1521,6 +1358,10 @@
       {
         "stars": 95042,
         "at": "2026-12-16T03:31:58.737Z"
+      },
+      {
+        "stars": 95148,
+        "at": "2026-12-16T15:09:40.943Z"
       }
     ],
     "zed-industries/gpui": [
@@ -1561,6 +1402,10 @@
       {
         "stars": 1678,
         "at": "2026-12-16T03:31:59.603Z"
+      },
+      {
+        "stars": 1702,
+        "at": "2026-12-16T15:09:41.779Z"
       }
     ],
     "NousResearch/hermes-agent": [
@@ -1591,6 +1436,10 @@
       {
         "stars": 273095,
         "at": "2026-12-16T03:31:57.847Z"
+      },
+      {
+        "stars": 273429,
+        "at": "2026-12-16T15:09:41.821Z"
       }
     ],
     "laravel/rust-framework": [
@@ -1633,6 +1482,10 @@
       {
         "stars": 214035,
         "at": "2026-12-16T03:31:59.541Z"
+      },
+      {
+        "stars": 214441,
+        "at": "2026-12-16T15:09:41.767Z"
       }
     ],
     "cloudflare/security-audit-skill": [
@@ -1671,6 +1524,10 @@
       {
         "stars": 23532,
         "at": "2026-12-12T05:24:46.344Z"
+      },
+      {
+        "stars": 23938,
+        "at": "2026-12-16T15:09:41.753Z"
       }
     ],
     "PathOfBuildingCommunity/PathOfBuilding-PoE2": [
@@ -1741,6 +1598,10 @@
       {
         "stars": 17573,
         "at": "2026-12-16T03:31:57.801Z"
+      },
+      {
+        "stars": 18446,
+        "at": "2026-12-16T15:09:40.923Z"
       }
     ],
     "shiyu-coder/Kronos": [
@@ -1817,6 +1678,10 @@
       {
         "stars": 14103,
         "at": "2026-12-16T03:31:57.849Z"
+      },
+      {
+        "stars": 14587,
+        "at": "2026-12-16T15:09:40.035Z"
       }
     ],
     "heygen-com/hyperframes": [
@@ -1827,6 +1692,10 @@
       {
         "stars": 106991,
         "at": "2026-12-16T03:31:57.801Z"
+      },
+      {
+        "stars": 108040,
+        "at": "2026-12-16T15:09:40.021Z"
       }
     ],
     "openai/skills": [
@@ -1863,23 +1732,70 @@
       {
         "stars": 348451,
         "at": "2026-12-16T03:31:57.797Z"
+      },
+      {
+        "stars": 349198,
+        "at": "2026-12-16T15:09:40.021Z"
       }
     ],
     "danieldaeschle/rusty-teams": [
       {
         "stars": 1953,
         "at": "2026-12-16T03:31:57.844Z"
+      },
+      {
+        "stars": 2356,
+        "at": "2026-12-16T15:09:39.960Z"
       }
     ],
     "openai/plugins": [
       {
         "stars": 9289,
         "at": "2026-12-16T03:31:58.723Z"
+      },
+      {
+        "stars": 9657,
+        "at": "2026-12-16T15:09:40.048Z"
+      }
+    ],
+    "jamwithai/production-agentic-rag-course": [
+      {
+        "stars": 10746,
+        "at": "2026-12-16T15:09:40.023Z"
+      }
+    ],
+    "shanraisshan/claude-code-best-practice": [
+      {
+        "stars": 70866,
+        "at": "2026-12-16T15:09:40.035Z"
+      }
+    ],
+    "Zaneris/passenger": [
+      {
+        "stars": 1735,
+        "at": "2026-12-16T15:09:40.048Z"
+      }
+    ],
+    "vllm-project/vllm-ascend": [
+      {
+        "stars": 3317,
+        "at": "2026-12-16T15:09:40.073Z"
+      }
+    ],
+    "gofiber/fiber": [
+      {
+        "stars": 40544,
+        "at": "2026-12-16T15:09:40.880Z"
+      }
+    ],
+    "aquasecurity/trivy": [
+      {
+        "stars": 40349,
+        "at": "2026-12-16T15:09:40.891Z"
       }
     ]
   },
   "sentAlerts": {
-    "magnitudedev/magnitude|24h": "2026-12-09T10:17:24.232Z",
     "Niko1221/Strata|72h": "2026-12-10T02:36:23.554Z",
     "langbot-app/LangBot|24h": "2026-12-11T10:00:13.082Z",
     "magnitudedev/magnitude|72h": "2026-12-11T10:00:13.082Z",
@@ -1896,6 +1812,7 @@
     "BitterSecurity/Decepticon|72h": "2026-12-16T03:32:00.567Z",
     "twobirdsfly/Hentai-Park|72h": "2026-12-16T03:32:00.567Z",
     "obra/superpowers|24h": "2026-12-16T03:32:00.567Z",
-    "stablyai/orca|72h": "2026-12-16T03:32:00.567Z"
+    "stablyai/orca|72h": "2026-12-16T03:32:00.567Z",
+    "heygen-com/hyperframes|24h": "2026-12-16T15:09:43.193Z"
   }
 }
