@@ -21,20 +21,6 @@
       "url": "https://github.com/thesysdev/openui",
       "firstSeenAt": "2026-12-04T20:28:40.082Z"
     },
-    "Infisical/infisical": {
-      "fullName": "Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "url": "https://github.com/Infisical/infisical",
-      "firstSeenAt": "2026-12-04T20:28:40.091Z"
-    },
-    "VoltAgent/awesome-design-md": {
-      "fullName": "VoltAgent/awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "",
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "firstSeenAt": "2026-12-04T20:28:41.400Z"
-    },
     "stablyai/orca": {
       "fullName": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -55,13 +41,6 @@
       "language": "C++",
       "url": "https://github.com/Niko1221/Strata",
       "firstSeenAt": "2026-12-05T16:52:58.201Z"
-    },
-    "jundot/omlx": {
-      "fullName": "jundot/omlx",
-      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "url": "https://github.com/jundot/omlx",
-      "firstSeenAt": "2026-12-05T16:52:58.225Z"
     },
     "unslothai/unsloth": {
       "fullName": "unslothai/unsloth",
@@ -97,13 +76,6 @@
       "language": "Rust",
       "url": "https://github.com/magnitudedev/magnitude",
       "firstSeenAt": "2026-12-07T21:30:51.665Z"
-    },
-    "jackwener/OpenCLI": {
-      "fullName": "jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "language": "JavaScript",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "firstSeenAt": "2026-12-07T21:30:52.419Z"
     },
     "tt-a1i/archify": {
       "fullName": "tt-a1i/archify",
@@ -196,20 +168,6 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "firstSeenAt": "2026-12-12T05:24:46.194Z"
     },
-    "cloudflare/security-audit-skill": {
-      "fullName": "cloudflare/security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "firstSeenAt": "2026-12-12T05:24:46.207Z"
-    },
-    "MervinPraison/PraisonAI": {
-      "fullName": "MervinPraison/PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "firstSeenAt": "2026-12-12T05:24:46.236Z"
-    },
     "KKKKhazix/khazix-skills": {
       "fullName": "KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
@@ -265,13 +223,6 @@
       "language": "Go",
       "url": "https://github.com/abhinavxd/libredesk",
       "firstSeenAt": "2026-12-13T12:16:46.664Z"
-    },
-    "antoniaci/blackbird": {
-      "fullName": "antoniaci/blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
-      "url": "https://github.com/antoniaci/blackbird",
-      "firstSeenAt": "2026-12-13T12:16:46.669Z"
     },
     "horizon-rust/horizon": {
       "fullName": "horizon-rust/horizon",
@@ -545,6 +496,55 @@
       "language": "Python",
       "url": "https://github.com/debpalash/VoiceStudio",
       "firstSeenAt": "2026-12-20T14:09:35.084Z"
+    },
+    "affaan-m/ECC": {
+      "fullName": "affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "url": "https://github.com/affaan-m/ECC",
+      "firstSeenAt": "2026-12-21T17:40:35.254Z"
+    },
+    "NVIDIA/garak": {
+      "fullName": "NVIDIA/garak",
+      "description": "the LLM vulnerability scanner",
+      "language": "Python",
+      "url": "https://github.com/NVIDIA/garak",
+      "firstSeenAt": "2026-12-21T17:40:35.297Z"
+    },
+    "scenario-labs/skills": {
+      "fullName": "scenario-labs/skills",
+      "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+      "language": "Python",
+      "url": "https://github.com/scenario-labs/skills",
+      "firstSeenAt": "2026-12-21T17:40:35.331Z"
+    },
+    "MengTo/Skills": {
+      "fullName": "MengTo/Skills",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "language": "HTML",
+      "url": "https://github.com/MengTo/Skills",
+      "firstSeenAt": "2026-12-21T17:40:36.149Z"
+    },
+    "ZhuLinsen/daily_stock_analysis": {
+      "fullName": "ZhuLinsen/daily_stock_analysis",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "language": "Python",
+      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+      "firstSeenAt": "2026-12-21T17:40:36.190Z"
+    },
+    "HuskerMinion/techo5": {
+      "fullName": "HuskerMinion/techo5",
+      "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+      "language": "Go",
+      "url": "https://github.com/HuskerMinion/techo5",
+      "firstSeenAt": "2026-12-21T17:40:36.198Z"
+    },
+    "deepseek-ai/3FS": {
+      "fullName": "deepseek-ai/3FS",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "language": "C++",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "firstSeenAt": "2026-12-21T17:40:36.203Z"
     }
   },
   "snapshots": {
@@ -580,41 +580,17 @@
     ],
     "andrewyng/openworker": [
       {
-        "stars": 23500,
-        "at": "2026-12-14T06:10:17.516Z"
-      },
-      {
         "stars": 23592,
         "at": "2026-12-15T04:39:29.945Z"
       }
     ],
     "thesysdev/openui": [
       {
-        "stars": 23473,
-        "at": "2026-12-14T06:10:16.688Z"
-      },
-      {
         "stars": 23751,
         "at": "2026-12-15T04:39:29.941Z"
       }
     ],
-    "Infisical/infisical": [
-      {
-        "stars": 34036,
-        "at": "2026-12-14T06:10:17.455Z"
-      }
-    ],
-    "VoltAgent/awesome-design-md": [
-      {
-        "stars": 140267,
-        "at": "2026-12-14T06:10:17.493Z"
-      }
-    ],
     "stablyai/orca": [
-      {
-        "stars": 180684,
-        "at": "2026-12-14T06:10:16.656Z"
-      },
       {
         "stars": 183614,
         "at": "2026-12-15T04:39:29.134Z"
@@ -681,10 +657,6 @@
       }
     ],
     "BitterSecurity/Decepticon": [
-      {
-        "stars": 12364,
-        "at": "2026-12-14T06:10:16.635Z"
-      },
       {
         "stars": 14158,
         "at": "2026-12-15T04:39:29.146Z"
@@ -760,13 +732,13 @@
       {
         "stars": 21219,
         "at": "2026-12-21T04:38:01.424Z"
+      },
+      {
+        "stars": 21630,
+        "at": "2026-12-21T17:40:36.191Z"
       }
     ],
     "Niko1221/Strata": [
-      {
-        "stars": 62844,
-        "at": "2026-12-14T06:10:16.621Z"
-      },
       {
         "stars": 63664,
         "at": "2026-12-15T04:39:29.889Z"
@@ -776,17 +748,7 @@
         "at": "2026-12-16T03:31:59.544Z"
       }
     ],
-    "jundot/omlx": [
-      {
-        "stars": 25687,
-        "at": "2026-12-14T06:10:17.471Z"
-      }
-    ],
     "unslothai/unsloth": [
-      {
-        "stars": 83897,
-        "at": "2026-12-14T06:10:17.459Z"
-      },
       {
         "stars": 84060,
         "at": "2026-12-15T04:39:29.892Z"
@@ -812,10 +774,6 @@
     ],
     "RinDig/icm-architect": [
       {
-        "stars": 12082,
-        "at": "2026-12-14T06:10:16.654Z"
-      },
-      {
         "stars": 12462,
         "at": "2026-12-15T04:39:29.145Z"
       },
@@ -837,10 +795,6 @@
       }
     ],
     "jesdga95/basalt": [
-      {
-        "stars": 6872,
-        "at": "2026-12-14T06:10:16.634Z"
-      },
       {
         "stars": 7164,
         "at": "2026-12-15T04:39:29.077Z"
@@ -903,10 +857,6 @@
       }
     ],
     "magnitudedev/magnitude": [
-      {
-        "stars": 19175,
-        "at": "2026-12-14T06:10:16.653Z"
-      },
       {
         "stars": 19757,
         "at": "2026-12-15T04:39:29.122Z"
@@ -982,19 +932,13 @@
       {
         "stars": 23468,
         "at": "2026-12-21T04:38:02.204Z"
-      }
-    ],
-    "jackwener/OpenCLI": [
+      },
       {
-        "stars": 33369,
-        "at": "2026-12-14T06:10:17.444Z"
+        "stars": 23729,
+        "at": "2026-12-21T17:40:37.119Z"
       }
     ],
     "tt-a1i/archify": [
-      {
-        "stars": 109799,
-        "at": "2026-12-14T06:10:17.436Z"
-      },
       {
         "stars": 110448,
         "at": "2026-12-15T04:39:29.946Z"
@@ -1011,10 +955,6 @@
       }
     ],
     "mksglu/context-mode": [
-      {
-        "stars": 39436,
-        "at": "2026-12-14T06:10:15.751Z"
-      },
       {
         "stars": 40499,
         "at": "2026-12-15T04:39:28.299Z"
@@ -1100,10 +1040,6 @@
     ],
     "hindsightai/hindsight": [
       {
-        "stars": 72711,
-        "at": "2026-12-14T06:10:17.479Z"
-      },
-      {
         "stars": 73352,
         "at": "2026-12-15T04:39:30.017Z"
       },
@@ -1137,10 +1073,6 @@
       }
     ],
     "langbot-app/LangBot": [
-      {
-        "stars": 24544,
-        "at": "2026-12-14T06:10:16.634Z"
-      },
       {
         "stars": 24828,
         "at": "2026-12-15T04:39:29.124Z"
@@ -1220,10 +1152,6 @@
     ],
     "PurpleDoubleD/locally-uncensored": [
       {
-        "stars": 8725,
-        "at": "2026-12-14T06:10:17.489Z"
-      },
-      {
         "stars": 9109,
         "at": "2026-12-15T04:39:29.943Z"
       },
@@ -1271,10 +1199,6 @@
       }
     ],
     "koala73/worldmonitor": [
-      {
-        "stars": 94388,
-        "at": "2026-12-14T06:10:15.752Z"
-      },
       {
         "stars": 94817,
         "at": "2026-12-15T04:39:29.056Z"
@@ -1402,10 +1326,6 @@
     ],
     "NousResearch/hermes-agent": [
       {
-        "stars": 271807,
-        "at": "2026-12-14T06:10:15.813Z"
-      },
-      {
         "stars": 272403,
         "at": "2026-12-15T04:39:28.282Z"
       },
@@ -1480,13 +1400,13 @@
       {
         "stars": 274941,
         "at": "2026-12-21T04:38:02.316Z"
+      },
+      {
+        "stars": 275137,
+        "at": "2026-12-21T17:40:37.129Z"
       }
     ],
     "DietrichGebert/ponytail": [
-      {
-        "stars": 212366,
-        "at": "2026-12-14T06:10:15.811Z"
-      },
       {
         "stars": 214035,
         "at": "2026-12-16T03:31:59.541Z"
@@ -1530,18 +1450,6 @@
       {
         "stars": 216729,
         "at": "2026-12-20T04:05:49.414Z"
-      }
-    ],
-    "cloudflare/security-audit-skill": [
-      {
-        "stars": 87231,
-        "at": "2026-12-14T06:10:15.806Z"
-      }
-    ],
-    "MervinPraison/PraisonAI": [
-      {
-        "stars": 10389,
-        "at": "2026-12-14T06:10:15.840Z"
       }
     ],
     "KKKKhazix/khazix-skills": [
@@ -1591,10 +1499,6 @@
       }
     ],
     "twobirdsfly/Hentai-Park": [
-      {
-        "stars": 12670,
-        "at": "2026-12-14T06:10:15.789Z"
-      },
       {
         "stars": 15561,
         "at": "2026-12-15T04:39:28.258Z"
@@ -1670,13 +1574,13 @@
       {
         "stars": 21741,
         "at": "2026-12-21T04:38:01.414Z"
+      },
+      {
+        "stars": 23408,
+        "at": "2026-12-21T17:40:36.146Z"
       }
     ],
     "shiyu-coder/Kronos": [
-      {
-        "stars": 49159,
-        "at": "2026-12-14T06:10:15.840Z"
-      },
       {
         "stars": 49492,
         "at": "2026-12-16T03:31:57.832Z"
@@ -1728,29 +1632,17 @@
     ],
     "AlexsJones/llmfit": [
       {
-        "stars": 40354,
-        "at": "2026-12-14T06:10:15.765Z"
-      },
-      {
         "stars": 40846,
         "at": "2026-12-15T04:39:28.315Z"
       }
     ],
     "KeygraphHQ/shannon": [
       {
-        "stars": 53595,
-        "at": "2026-12-14T06:10:15.798Z"
-      },
-      {
         "stars": 54179,
         "at": "2026-12-15T04:39:28.320Z"
       }
     ],
     "abhinavxd/libredesk": [
-      {
-        "stars": 4386,
-        "at": "2026-12-14T06:10:16.577Z"
-      },
       {
         "stars": 5084,
         "at": "2026-12-15T04:39:28.290Z"
@@ -1770,12 +1662,6 @@
       {
         "stars": 5628,
         "at": "2026-12-21T04:38:01.436Z"
-      }
-    ],
-    "antoniaci/blackbird": [
-      {
-        "stars": 11023,
-        "at": "2026-12-14T06:10:16.633Z"
       }
     ],
     "horizon-rust/horizon": [
@@ -1798,6 +1684,10 @@
       {
         "stars": 14926,
         "at": "2026-12-17T05:03:00.764Z"
+      },
+      {
+        "stars": 15532,
+        "at": "2026-12-21T17:40:37.059Z"
       }
     ],
     "heygen-com/hyperframes": [
@@ -1924,6 +1814,10 @@
       {
         "stars": 353978,
         "at": "2026-12-21T04:38:02.197Z"
+      },
+      {
+        "stars": 354488,
+        "at": "2026-12-21T17:40:37.050Z"
       }
     ],
     "danieldaeschle/rusty-teams": [
@@ -2028,6 +1922,10 @@
       {
         "stars": 12483,
         "at": "2026-12-21T04:38:01.425Z"
+      },
+      {
+        "stars": 12583,
+        "at": "2026-12-21T17:40:36.239Z"
       }
     ],
     "jamwithai/production-agentic-rag-course": [
@@ -2112,6 +2010,10 @@
       {
         "stars": 74510,
         "at": "2026-12-21T04:38:01.396Z"
+      },
+      {
+        "stars": 74731,
+        "at": "2026-12-21T17:40:36.200Z"
       }
     ],
     "Zaneris/passenger": [
@@ -2286,6 +2188,10 @@
       {
         "stars": 7487,
         "at": "2026-12-21T04:38:02.204Z"
+      },
+      {
+        "stars": 7579,
+        "at": "2026-12-21T17:40:37.078Z"
       }
     ],
     "commaai/openpilot": [
@@ -2374,6 +2280,10 @@
       {
         "stars": 7253,
         "at": "2026-12-21T04:38:00.549Z"
+      },
+      {
+        "stars": 8417,
+        "at": "2026-12-21T17:40:35.304Z"
       }
     ],
     "php/php-src": [
@@ -2434,6 +2344,10 @@
       {
         "stars": 11931,
         "at": "2026-12-21T04:38:00.574Z"
+      },
+      {
+        "stars": 12347,
+        "at": "2026-12-21T17:40:35.279Z"
       }
     ],
     "unitycatalog/unitycatalog": [
@@ -2494,6 +2408,10 @@
       {
         "stars": 29627,
         "at": "2026-12-21T04:38:01.363Z"
+      },
+      {
+        "stars": 30719,
+        "at": "2026-12-21T17:40:36.152Z"
       }
     ],
     "NVIDIA/physicsnemo": [
@@ -2610,6 +2528,10 @@
       {
         "stars": 916,
         "at": "2026-12-21T04:38:00.603Z"
+      },
+      {
+        "stars": 1114,
+        "at": "2026-12-21T17:40:36.145Z"
       }
     ],
     "google/GNM": [
@@ -2644,6 +2566,10 @@
       {
         "stars": 4605,
         "at": "2026-12-21T04:38:00.533Z"
+      },
+      {
+        "stars": 6194,
+        "at": "2026-12-21T17:40:35.243Z"
       }
     ],
     "antirez/ds4": [
@@ -2748,6 +2674,10 @@
       {
         "stars": 40792,
         "at": "2026-12-20T04:05:48.564Z"
+      },
+      {
+        "stars": 41500,
+        "at": "2026-12-21T17:40:35.278Z"
       }
     ],
     "SnailSploit/Claude-Red": [
@@ -2802,6 +2732,10 @@
       {
         "stars": 23155,
         "at": "2026-12-21T04:38:00.514Z"
+      },
+      {
+        "stars": 23360,
+        "at": "2026-12-21T17:40:35.251Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
@@ -2838,6 +2772,10 @@
       {
         "stars": 3142,
         "at": "2026-12-21T04:38:01.394Z"
+      },
+      {
+        "stars": 3804,
+        "at": "2026-12-21T17:40:35.352Z"
       }
     ],
     "ZigZagBoi1/V14.00-v14.23-Research": [
@@ -2866,12 +2804,56 @@
       {
         "stars": 131781,
         "at": "2026-12-21T04:38:01.394Z"
+      },
+      {
+        "stars": 132793,
+        "at": "2026-12-21T17:40:35.271Z"
+      }
+    ],
+    "affaan-m/ECC": [
+      {
+        "stars": 326150,
+        "at": "2026-12-21T17:40:35.254Z"
+      }
+    ],
+    "NVIDIA/garak": [
+      {
+        "stars": 11596,
+        "at": "2026-12-21T17:40:35.297Z"
+      }
+    ],
+    "scenario-labs/skills": [
+      {
+        "stars": 5517,
+        "at": "2026-12-21T17:40:35.331Z"
+      }
+    ],
+    "MengTo/Skills": [
+      {
+        "stars": 12125,
+        "at": "2026-12-21T17:40:36.149Z"
+      }
+    ],
+    "ZhuLinsen/daily_stock_analysis": [
+      {
+        "stars": 78015,
+        "at": "2026-12-21T17:40:36.190Z"
+      }
+    ],
+    "HuskerMinion/techo5": [
+      {
+        "stars": 1620,
+        "at": "2026-12-21T17:40:36.198Z"
+      }
+    ],
+    "deepseek-ai/3FS": [
+      {
+        "stars": 11479,
+        "at": "2026-12-21T17:40:36.203Z"
       }
     ]
   },
   "sentAlerts": {
-    "twobirdsfly/Hentai-Park|24h": "2026-12-14T06:10:18.104Z",
-    "stablyai/orca|24h": "2026-12-14T06:10:18.104Z",
     "mksglu/context-mode|72h": "2026-12-15T04:39:30.663Z",
     "BitterSecurity/Decepticon|24h": "2026-12-15T04:39:30.663Z",
     "Niko1221/Strata|24h": "2026-12-15T04:39:30.663Z",
@@ -2888,6 +2870,9 @@
     "mattpocock/skills|72h": "2026-12-19T13:55:01.204Z",
     "Leonxlnx/cinetic|24h": "2026-12-19T19:36:24.084Z",
     "Ray-lea/Argus|24h": "2026-12-19T19:36:24.084Z",
-    "google/GNM|24h": "2026-12-21T04:38:02.896Z"
+    "google/GNM|24h": "2026-12-21T04:38:02.896Z",
+    "Leonxlnx/cinetic|72h": "2026-12-21T17:40:37.830Z",
+    "debpalash/VoiceStudio|24h": "2026-12-21T17:40:37.830Z",
+    "Ray-lea/Argus|72h": "2026-12-21T17:40:37.830Z"
   }
 }
