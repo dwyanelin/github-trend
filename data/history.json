@@ -394,7 +394,7 @@
     },
     "sickn33/agentic-awesome-skills": {
       "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "firstSeenAt": "2026-12-19T13:54:58.956Z"
@@ -736,6 +736,10 @@
       {
         "stars": 21630,
         "at": "2026-12-21T17:40:36.191Z"
+      },
+      {
+        "stars": 21945,
+        "at": "2026-12-22T01:59:09.919Z"
       }
     ],
     "Niko1221/Strata": [
@@ -936,6 +940,10 @@
       {
         "stars": 23729,
         "at": "2026-12-21T17:40:37.119Z"
+      },
+      {
+        "stars": 23896,
+        "at": "2026-12-22T01:59:10.680Z"
       }
     ],
     "tt-a1i/archify": [
@@ -1404,6 +1412,10 @@
       {
         "stars": 275137,
         "at": "2026-12-21T17:40:37.129Z"
+      },
+      {
+        "stars": 275231,
+        "at": "2026-12-22T01:59:10.710Z"
       }
     ],
     "DietrichGebert/ponytail": [
@@ -1578,6 +1590,10 @@
       {
         "stars": 23408,
         "at": "2026-12-21T17:40:36.146Z"
+      },
+      {
+        "stars": 23688,
+        "at": "2026-12-22T01:59:09.671Z"
       }
     ],
     "shiyu-coder/Kronos": [
@@ -1688,6 +1704,10 @@
       {
         "stars": 15532,
         "at": "2026-12-21T17:40:37.059Z"
+      },
+      {
+        "stars": 15591,
+        "at": "2026-12-22T01:59:10.687Z"
       }
     ],
     "heygen-com/hyperframes": [
@@ -1818,6 +1838,10 @@
       {
         "stars": 354488,
         "at": "2026-12-21T17:40:37.050Z"
+      },
+      {
+        "stars": 354695,
+        "at": "2026-12-22T01:59:10.777Z"
       }
     ],
     "danieldaeschle/rusty-teams": [
@@ -1926,6 +1950,10 @@
       {
         "stars": 12583,
         "at": "2026-12-21T17:40:36.239Z"
+      },
+      {
+        "stars": 12638,
+        "at": "2026-12-22T01:59:09.685Z"
       }
     ],
     "jamwithai/production-agentic-rag-course": [
@@ -2014,6 +2042,10 @@
       {
         "stars": 74731,
         "at": "2026-12-21T17:40:36.200Z"
+      },
+      {
+        "stars": 74859,
+        "at": "2026-12-22T01:59:09.679Z"
       }
     ],
     "Zaneris/passenger": [
@@ -2192,6 +2224,10 @@
       {
         "stars": 7579,
         "at": "2026-12-21T17:40:37.078Z"
+      },
+      {
+        "stars": 7620,
+        "at": "2026-12-22T01:59:10.741Z"
       }
     ],
     "commaai/openpilot": [
@@ -2284,6 +2320,10 @@
       {
         "stars": 8417,
         "at": "2026-12-21T17:40:35.304Z"
+      },
+      {
+        "stars": 8982,
+        "at": "2026-12-22T01:59:08.823Z"
       }
     ],
     "php/php-src": [
@@ -2348,6 +2388,10 @@
       {
         "stars": 12347,
         "at": "2026-12-21T17:40:35.279Z"
+      },
+      {
+        "stars": 12591,
+        "at": "2026-12-22T01:59:08.805Z"
       }
     ],
     "unitycatalog/unitycatalog": [
@@ -2412,6 +2456,10 @@
       {
         "stars": 30719,
         "at": "2026-12-21T17:40:36.152Z"
+      },
+      {
+        "stars": 31146,
+        "at": "2026-12-22T01:59:10.710Z"
       }
     ],
     "NVIDIA/physicsnemo": [
@@ -2476,6 +2524,10 @@
       {
         "stars": 52938,
         "at": "2026-12-21T04:38:00.602Z"
+      },
+      {
+        "stars": 53459,
+        "at": "2026-12-22T01:59:08.832Z"
       }
     ],
     "0x4m4/hexstrike-ai": [
@@ -2532,6 +2584,10 @@
       {
         "stars": 1114,
         "at": "2026-12-21T17:40:36.145Z"
+      },
+      {
+        "stars": 1211,
+        "at": "2026-12-22T01:59:09.735Z"
       }
     ],
     "google/GNM": [
@@ -2570,6 +2626,10 @@
       {
         "stars": 6194,
         "at": "2026-12-21T17:40:35.243Z"
+      },
+      {
+        "stars": 6774,
+        "at": "2026-12-22T01:59:08.854Z"
       }
     ],
     "antirez/ds4": [
@@ -2678,6 +2738,10 @@
       {
         "stars": 41500,
         "at": "2026-12-21T17:40:35.278Z"
+      },
+      {
+        "stars": 41748,
+        "at": "2026-12-22T01:59:08.850Z"
       }
     ],
     "SnailSploit/Claude-Red": [
@@ -2736,6 +2800,10 @@
       {
         "stars": 23360,
         "at": "2026-12-21T17:40:35.251Z"
+      },
+      {
+        "stars": 23458,
+        "at": "2026-12-22T01:59:09.625Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
@@ -2776,6 +2844,10 @@
       {
         "stars": 3804,
         "at": "2026-12-21T17:40:35.352Z"
+      },
+      {
+        "stars": 4137,
+        "at": "2026-12-22T01:59:08.793Z"
       }
     ],
     "ZigZagBoi1/V14.00-v14.23-Research": [
@@ -2808,48 +2880,80 @@
       {
         "stars": 132793,
         "at": "2026-12-21T17:40:35.271Z"
+      },
+      {
+        "stars": 133229,
+        "at": "2026-12-22T01:59:08.816Z"
       }
     ],
     "affaan-m/ECC": [
       {
         "stars": 326150,
         "at": "2026-12-21T17:40:35.254Z"
+      },
+      {
+        "stars": 326344,
+        "at": "2026-12-22T01:59:08.833Z"
       }
     ],
     "NVIDIA/garak": [
       {
         "stars": 11596,
         "at": "2026-12-21T17:40:35.297Z"
+      },
+      {
+        "stars": 11930,
+        "at": "2026-12-22T01:59:08.882Z"
       }
     ],
     "scenario-labs/skills": [
       {
         "stars": 5517,
         "at": "2026-12-21T17:40:35.331Z"
+      },
+      {
+        "stars": 5719,
+        "at": "2026-12-22T01:59:08.840Z"
       }
     ],
     "MengTo/Skills": [
       {
         "stars": 12125,
         "at": "2026-12-21T17:40:36.149Z"
+      },
+      {
+        "stars": 12495,
+        "at": "2026-12-22T01:59:09.682Z"
       }
     ],
     "ZhuLinsen/daily_stock_analysis": [
       {
         "stars": 78015,
         "at": "2026-12-21T17:40:36.190Z"
+      },
+      {
+        "stars": 78186,
+        "at": "2026-12-22T01:59:09.677Z"
       }
     ],
     "HuskerMinion/techo5": [
       {
         "stars": 1620,
         "at": "2026-12-21T17:40:36.198Z"
+      },
+      {
+        "stars": 1750,
+        "at": "2026-12-22T01:59:09.783Z"
       }
     ],
     "deepseek-ai/3FS": [
       {
         "stars": 11479,
         "at": "2026-12-21T17:40:36.203Z"
+      },
+      {
+        "stars": 11642,
+        "at": "2026-12-22T01:59:09.677Z"
       }
     ]
   },
@@ -2873,6 +2977,7 @@
     "google/GNM|24h": "2026-12-21T04:38:02.896Z",
     "Leonxlnx/cinetic|72h": "2026-12-21T17:40:37.830Z",
     "debpalash/VoiceStudio|24h": "2026-12-21T17:40:37.830Z",
-    "Ray-lea/Argus|72h": "2026-12-21T17:40:37.830Z"
+    "Ray-lea/Argus|72h": "2026-12-21T17:40:37.830Z",
+    "twobirdsfly/Hentai-Park|24h": "2026-12-22T01:59:12.153Z"
   }
 }
