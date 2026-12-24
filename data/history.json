@@ -289,7 +289,7 @@
     },
     "sickn33/agentic-awesome-skills": {
       "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "firstSeenAt": "2026-12-19T13:54:58.956Z"
@@ -510,6 +510,132 @@
       "language": "Python",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "firstSeenAt": "2026-12-22T11:07:08.507Z"
+    },
+    "solidjs/solid": {
+      "fullName": "solidjs/solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "url": "https://github.com/solidjs/solid",
+      "firstSeenAt": "2026-12-24T00:00:23.775Z"
+    },
+    "mlflow/mlflow": {
+      "fullName": "mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "url": "https://github.com/mlflow/mlflow",
+      "firstSeenAt": "2026-12-24T00:00:23.776Z"
+    },
+    "dmlc/xgboost": {
+      "fullName": "dmlc/xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "url": "https://github.com/dmlc/xgboost",
+      "firstSeenAt": "2026-12-24T00:00:23.778Z"
+    },
+    "electron/electron": {
+      "fullName": "electron/electron",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "url": "https://github.com/electron/electron",
+      "firstSeenAt": "2026-12-24T00:00:23.779Z"
+    },
+    "n8n-io/n8n": {
+      "fullName": "n8n-io/n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "url": "https://github.com/n8n-io/n8n",
+      "firstSeenAt": "2026-12-24T00:00:23.786Z"
+    },
+    "sveltejs/svelte": {
+      "fullName": "sveltejs/svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "url": "https://github.com/sveltejs/svelte",
+      "firstSeenAt": "2026-12-24T00:00:23.801Z"
+    },
+    "vllm-project/vllm": {
+      "fullName": "vllm-project/vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "url": "https://github.com/vllm-project/vllm",
+      "firstSeenAt": "2026-12-24T00:00:23.818Z"
+    },
+    "apache/kafka": {
+      "fullName": "apache/kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "url": "https://github.com/apache/kafka",
+      "firstSeenAt": "2026-12-24T00:00:23.818Z"
+    },
+    "golang/go": {
+      "fullName": "golang/go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "url": "https://github.com/golang/go",
+      "firstSeenAt": "2026-12-24T00:00:23.846Z"
+    },
+    "pydantic/pydantic": {
+      "fullName": "pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "url": "https://github.com/pydantic/pydantic",
+      "firstSeenAt": "2026-12-24T00:00:23.850Z"
+    },
+    "appwrite/appwrite": {
+      "fullName": "appwrite/appwrite",
+      "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "url": "https://github.com/appwrite/appwrite",
+      "firstSeenAt": "2026-12-24T00:00:24.668Z"
+    },
+    "ruvnet/RuView": {
+      "fullName": "ruvnet/RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "url": "https://github.com/ruvnet/RuView",
+      "firstSeenAt": "2026-12-24T00:00:24.691Z"
+    },
+    "gohugoio/hugo": {
+      "fullName": "gohugoio/hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "url": "https://github.com/gohugoio/hugo",
+      "firstSeenAt": "2026-12-24T00:00:24.694Z"
+    },
+    "keycloak/keycloak": {
+      "fullName": "keycloak/keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "url": "https://github.com/keycloak/keycloak",
+      "firstSeenAt": "2026-12-24T00:00:24.699Z"
+    },
+    "eslint/eslint": {
+      "fullName": "eslint/eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "url": "https://github.com/eslint/eslint",
+      "firstSeenAt": "2026-12-24T00:00:24.729Z"
+    },
+    "mongodb/mongo": {
+      "fullName": "mongodb/mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "url": "https://github.com/mongodb/mongo",
+      "firstSeenAt": "2026-12-24T00:00:24.744Z"
+    },
+    "evanw/esbuild": {
+      "fullName": "evanw/esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "url": "https://github.com/evanw/esbuild",
+      "firstSeenAt": "2026-12-24T00:00:25.591Z"
+    },
+    "mrdoob/three.js": {
+      "fullName": "mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "url": "https://github.com/mrdoob/three.js",
+      "firstSeenAt": "2026-12-24T00:00:25.601Z"
     }
   },
   "snapshots": {
@@ -540,10 +666,6 @@
       }
     ],
     "stablyai/orca": [
-      {
-        "stars": 188692,
-        "at": "2026-12-16T22:56:33.688Z"
-      },
       {
         "stars": 189575,
         "at": "2026-12-17T05:03:02.463Z"
@@ -594,10 +716,6 @@
       }
     ],
     "BitterSecurity/Decepticon": [
-      {
-        "stars": 17833,
-        "at": "2026-12-16T22:56:31.953Z"
-      },
       {
         "stars": 18195,
         "at": "2026-12-17T05:03:00.745Z"
@@ -685,13 +803,13 @@
       {
         "stars": 23063,
         "at": "2026-12-23T18:47:32.861Z"
+      },
+      {
+        "stars": 23180,
+        "at": "2026-12-24T00:00:25.545Z"
       }
     ],
     "ArnasDon/wacrm": [
-      {
-        "stars": 4916,
-        "at": "2026-12-16T22:56:33.676Z"
-      },
       {
         "stars": 4927,
         "at": "2026-12-17T05:03:02.414Z"
@@ -699,19 +817,11 @@
     ],
     "RinDig/icm-architect": [
       {
-        "stars": 13006,
-        "at": "2026-12-16T22:56:33.702Z"
-      },
-      {
         "stars": 13070,
         "at": "2026-12-17T05:03:02.438Z"
       }
     ],
     "jesdga95/basalt": [
-      {
-        "stars": 7705,
-        "at": "2026-12-16T22:56:32.775Z"
-      },
       {
         "stars": 7774,
         "at": "2026-12-17T05:03:01.602Z"
@@ -758,10 +868,6 @@
       }
     ],
     "magnitudedev/magnitude": [
-      {
-        "stars": 21164,
-        "at": "2026-12-16T22:56:32.850Z"
-      },
       {
         "stars": 21324,
         "at": "2026-12-17T05:03:01.564Z"
@@ -833,10 +939,6 @@
     ],
     "mksglu/context-mode": [
       {
-        "stars": 41745,
-        "at": "2026-12-16T22:56:32.805Z"
-      },
-      {
         "stars": 41843,
         "at": "2026-12-17T05:03:01.611Z"
       },
@@ -899,10 +1001,6 @@
     ],
     "hindsightai/hindsight": [
       {
-        "stars": 74025,
-        "at": "2026-12-16T22:56:33.712Z"
-      },
-      {
         "stars": 74119,
         "at": "2026-12-17T05:03:02.445Z"
       },
@@ -920,10 +1018,6 @@
       }
     ],
     "langbot-app/LangBot": [
-      {
-        "stars": 25290,
-        "at": "2026-12-16T22:56:32.793Z"
-      },
       {
         "stars": 25368,
         "at": "2026-12-17T05:03:01.582Z"
@@ -987,19 +1081,11 @@
     ],
     "PurpleDoubleD/locally-uncensored": [
       {
-        "stars": 9615,
-        "at": "2026-12-16T22:56:32.826Z"
-      },
-      {
         "stars": 9670,
         "at": "2026-12-17T05:03:01.590Z"
       }
     ],
     "MiniMax-AI/minimax-code": [
-      {
-        "stars": 3680,
-        "at": "2026-12-16T22:56:32.853Z"
-      },
       {
         "stars": 3705,
         "at": "2026-12-17T05:03:01.601Z"
@@ -1018,10 +1104,6 @@
       }
     ],
     "koala73/worldmonitor": [
-      {
-        "stars": 95211,
-        "at": "2026-12-16T22:56:32.805Z"
-      },
       {
         "stars": 95262,
         "at": "2026-12-17T05:03:01.583Z"
@@ -1099,10 +1181,6 @@
     ],
     "forcedotcom/sf-skills": [
       {
-        "stars": 1717,
-        "at": "2026-12-16T22:56:33.706Z"
-      },
-      {
         "stars": 1728,
         "at": "2026-12-17T05:03:02.435Z"
       },
@@ -1120,10 +1198,6 @@
       }
     ],
     "NousResearch/hermes-agent": [
-      {
-        "stars": 273534,
-        "at": "2026-12-16T22:56:33.677Z"
-      },
       {
         "stars": 273618,
         "at": "2026-12-17T05:03:02.463Z"
@@ -1195,10 +1269,6 @@
     ],
     "DietrichGebert/ponytail": [
       {
-        "stars": 214674,
-        "at": "2026-12-16T22:56:33.674Z"
-      },
-      {
         "stars": 214861,
         "at": "2026-12-17T05:03:02.453Z"
       },
@@ -1233,10 +1303,6 @@
     ],
     "KKKKhazix/khazix-skills": [
       {
-        "stars": 23958,
-        "at": "2026-12-16T22:56:33.708Z"
-      },
-      {
         "stars": 24009,
         "at": "2026-12-17T05:03:02.474Z"
       },
@@ -1268,10 +1334,6 @@
       }
     ],
     "twobirdsfly/Hentai-Park": [
-      {
-        "stars": 18555,
-        "at": "2026-12-16T22:56:32.851Z"
-      },
       {
         "stars": 18735,
         "at": "2026-12-17T05:03:01.609Z"
@@ -1427,10 +1489,6 @@
     ],
     "horizon-rust/horizon": [
       {
-        "stars": 14786,
-        "at": "2026-12-16T22:56:32.007Z"
-      },
-      {
         "stars": 14926,
         "at": "2026-12-17T05:03:00.764Z"
       },
@@ -1465,19 +1523,11 @@
     ],
     "heygen-com/hyperframes": [
       {
-        "stars": 108487,
-        "at": "2026-12-16T22:56:31.980Z"
-      },
-      {
         "stars": 108883,
         "at": "2026-12-17T05:03:00.786Z"
       }
     ],
     "mattpocock/skills": [
-      {
-        "stars": 349523,
-        "at": "2026-12-16T22:56:31.935Z"
-      },
       {
         "stars": 349875,
         "at": "2026-12-17T05:03:00.739Z"
@@ -1565,13 +1615,13 @@
       {
         "stars": 356096,
         "at": "2026-12-23T18:47:32.792Z"
+      },
+      {
+        "stars": 356201,
+        "at": "2026-12-24T00:00:26.445Z"
       }
     ],
     "danieldaeschle/rusty-teams": [
-      {
-        "stars": 2568,
-        "at": "2026-12-16T22:56:31.922Z"
-      },
       {
         "stars": 2702,
         "at": "2026-12-17T05:03:00.757Z"
@@ -1610,10 +1660,6 @@
       }
     ],
     "openai/plugins": [
-      {
-        "stars": 10028,
-        "at": "2026-12-16T22:56:31.968Z"
-      },
       {
         "stars": 10342,
         "at": "2026-12-17T05:03:00.763Z"
@@ -1701,23 +1747,19 @@
       {
         "stars": 12913,
         "at": "2026-12-23T18:47:32.071Z"
+      },
+      {
+        "stars": 12932,
+        "at": "2026-12-24T00:00:25.561Z"
       }
     ],
     "jamwithai/production-agentic-rag-course": [
-      {
-        "stars": 10872,
-        "at": "2026-12-16T22:56:31.944Z"
-      },
       {
         "stars": 10996,
         "at": "2026-12-17T05:03:00.704Z"
       }
     ],
     "shanraisshan/claude-code-best-practice": [
-      {
-        "stars": 71213,
-        "at": "2026-12-16T22:56:31.949Z"
-      },
       {
         "stars": 71547,
         "at": "2026-12-17T05:03:00.771Z"
@@ -1805,13 +1847,13 @@
       {
         "stars": 75389,
         "at": "2026-12-23T18:47:32.958Z"
+      },
+      {
+        "stars": 75438,
+        "at": "2026-12-24T00:00:25.535Z"
       }
     ],
     "Zaneris/passenger": [
-      {
-        "stars": 1866,
-        "at": "2026-12-16T22:56:31.968Z"
-      },
       {
         "stars": 1948,
         "at": "2026-12-17T05:03:00.750Z"
@@ -1831,10 +1873,6 @@
     ],
     "vllm-project/vllm-ascend": [
       {
-        "stars": 3347,
-        "at": "2026-12-16T22:56:31.950Z"
-      },
-      {
         "stars": 3401,
         "at": "2026-12-17T05:03:00.763Z"
       },
@@ -1853,10 +1891,6 @@
     ],
     "gofiber/fiber": [
       {
-        "stars": 40649,
-        "at": "2026-12-16T22:56:32.870Z"
-      },
-      {
         "stars": 40752,
         "at": "2026-12-17T05:03:01.612Z"
       },
@@ -1874,10 +1908,6 @@
       }
     ],
     "aquasecurity/trivy": [
-      {
-        "stars": 40459,
-        "at": "2026-12-16T22:56:32.812Z"
-      },
       {
         "stars": 40561,
         "at": "2026-12-17T05:03:01.617Z"
@@ -1991,6 +2021,10 @@
       {
         "stars": 7867,
         "at": "2026-12-23T18:47:32.831Z"
+      },
+      {
+        "stars": 7880,
+        "at": "2026-12-24T00:00:25.660Z"
       }
     ],
     "commaai/openpilot": [
@@ -2053,6 +2087,10 @@
       {
         "stars": 66638,
         "at": "2026-12-23T18:47:32.820Z"
+      },
+      {
+        "stars": 66652,
+        "at": "2026-12-24T00:00:26.526Z"
       }
     ],
     "Leonxlnx/cinetic": [
@@ -2127,6 +2165,10 @@
       {
         "stars": 11384,
         "at": "2026-12-23T18:47:32.064Z"
+      },
+      {
+        "stars": 11587,
+        "at": "2026-12-24T00:00:25.536Z"
       }
     ],
     "php/php-src": [
@@ -2215,6 +2257,10 @@
       {
         "stars": 13718,
         "at": "2026-12-23T18:47:32.076Z"
+      },
+      {
+        "stars": 13810,
+        "at": "2026-12-24T00:00:25.575Z"
       }
     ],
     "unitycatalog/unitycatalog": [
@@ -2303,6 +2349,10 @@
       {
         "stars": 34373,
         "at": "2026-12-23T18:47:32.861Z"
+      },
+      {
+        "stars": 34593,
+        "at": "2026-12-24T00:00:26.489Z"
       }
     ],
     "NVIDIA/physicsnemo": [
@@ -2379,6 +2429,10 @@
       {
         "stars": 54486,
         "at": "2026-12-23T11:15:01.594Z"
+      },
+      {
+        "stars": 54688,
+        "at": "2026-12-24T00:00:26.477Z"
       }
     ],
     "0x4m4/hexstrike-ai": [
@@ -2417,6 +2471,10 @@
       {
         "stars": 16529,
         "at": "2026-12-23T18:47:32.826Z"
+      },
+      {
+        "stars": 16559,
+        "at": "2026-12-24T00:00:26.499Z"
       }
     ],
     "HiveForensics-AI/knolo-core": [
@@ -2653,6 +2711,10 @@
       {
         "stars": 43044,
         "at": "2026-12-23T18:47:31.220Z"
+      },
+      {
+        "stars": 43134,
+        "at": "2026-12-24T00:00:26.496Z"
       }
     ],
     "SnailSploit/Claude-Red": [
@@ -2985,6 +3047,10 @@
       {
         "stars": 12482,
         "at": "2026-12-23T18:47:31.182Z"
+      },
+      {
+        "stars": 12543,
+        "at": "2026-12-24T00:00:25.618Z"
       }
     ],
     "kalil0321/reverse-api-engineer": [
@@ -2999,6 +3065,10 @@
       {
         "stars": 7779,
         "at": "2026-12-23T00:13:00.626Z"
+      },
+      {
+        "stars": 8557,
+        "at": "2026-12-24T00:00:24.701Z"
       }
     ],
     "alibaba/open-code-review": [
@@ -3021,6 +3091,10 @@
       {
         "stars": 60295,
         "at": "2026-12-23T18:47:31.236Z"
+      },
+      {
+        "stars": 60346,
+        "at": "2026-12-24T00:00:25.643Z"
       }
     ],
     "google/skills": [
@@ -3065,6 +3139,10 @@
       {
         "stars": 10796,
         "at": "2026-12-23T18:47:31.201Z"
+      },
+      {
+        "stars": 11132,
+        "at": "2026-12-24T00:00:24.658Z"
       }
     ],
     "nextlevelbuilder/ui-ux-pro-max-skill": [
@@ -3087,6 +3165,10 @@
       {
         "stars": 168316,
         "at": "2026-12-23T18:47:32.031Z"
+      },
+      {
+        "stars": 168500,
+        "at": "2026-12-24T00:00:24.727Z"
       }
     ],
     "twbs/bootstrap": [
@@ -3131,6 +3213,10 @@
       {
         "stars": 128896,
         "at": "2026-12-23T18:47:32.063Z"
+      },
+      {
+        "stars": 128956,
+        "at": "2026-12-24T00:00:24.681Z"
       }
     ],
     "vitejs/vite": [
@@ -3198,10 +3284,117 @@
         "stars": 101378,
         "at": "2026-12-23T18:47:32.051Z"
       }
+    ],
+    "solidjs/solid": [
+      {
+        "stars": 37174,
+        "at": "2026-12-24T00:00:23.776Z"
+      }
+    ],
+    "mlflow/mlflow": [
+      {
+        "stars": 29408,
+        "at": "2026-12-24T00:00:23.776Z"
+      }
+    ],
+    "dmlc/xgboost": [
+      {
+        "stars": 29150,
+        "at": "2026-12-24T00:00:23.778Z"
+      }
+    ],
+    "electron/electron": [
+      {
+        "stars": 124498,
+        "at": "2026-12-24T00:00:23.779Z"
+      }
+    ],
+    "n8n-io/n8n": [
+      {
+        "stars": 215110,
+        "at": "2026-12-24T00:00:23.786Z"
+      }
+    ],
+    "sveltejs/svelte": [
+      {
+        "stars": 90218,
+        "at": "2026-12-24T00:00:23.801Z"
+      }
+    ],
+    "vllm-project/vllm": [
+      {
+        "stars": 99410,
+        "at": "2026-12-24T00:00:23.818Z"
+      }
+    ],
+    "apache/kafka": [
+      {
+        "stars": 34433,
+        "at": "2026-12-24T00:00:23.818Z"
+      }
+    ],
+    "golang/go": [
+      {
+        "stars": 138384,
+        "at": "2026-12-24T00:00:23.846Z"
+      }
+    ],
+    "pydantic/pydantic": [
+      {
+        "stars": 30109,
+        "at": "2026-12-24T00:00:23.850Z"
+      }
+    ],
+    "appwrite/appwrite": [
+      {
+        "stars": 59204,
+        "at": "2026-12-24T00:00:24.668Z"
+      }
+    ],
+    "ruvnet/RuView": [
+      {
+        "stars": 110030,
+        "at": "2026-12-24T00:00:24.691Z"
+      }
+    ],
+    "gohugoio/hugo": [
+      {
+        "stars": 90847,
+        "at": "2026-12-24T00:00:24.694Z"
+      }
+    ],
+    "keycloak/keycloak": [
+      {
+        "stars": 38564,
+        "at": "2026-12-24T00:00:24.699Z"
+      }
+    ],
+    "eslint/eslint": [
+      {
+        "stars": 27770,
+        "at": "2026-12-24T00:00:24.729Z"
+      }
+    ],
+    "mongodb/mongo": [
+      {
+        "stars": 28770,
+        "at": "2026-12-24T00:00:24.744Z"
+      }
+    ],
+    "evanw/esbuild": [
+      {
+        "stars": 40302,
+        "at": "2026-12-24T00:00:25.591Z"
+      }
+    ],
+    "mrdoob/three.js": [
+      {
+        "stars": 122266,
+        "at": "2026-12-24T00:00:25.601Z"
+      }
     ]
   },
   "sentAlerts": {
-    "horizon-rust/horizon|24h": "2026-12-16T22:56:34.377Z",
     "openai/plugins|24h": "2026-12-17T14:56:07.942Z",
     "mattpocock/skills|24h": "2026-12-17T14:56:07.942Z",
     "shanraisshan/claude-code-best-practice|24h": "2026-12-18T04:30:02.282Z",
