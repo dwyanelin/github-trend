@@ -1,12 +1,5 @@
 {
   "repos": {
-    "obra/superpowers": {
-      "fullName": "obra/superpowers",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "language": "Shell",
-      "url": "https://github.com/obra/superpowers",
-      "firstSeenAt": "2026-11-17T12:52:02.190Z"
-    },
     "stablyai/orca": {
       "fullName": "stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
@@ -77,13 +70,6 @@
       "url": "https://github.com/DietrichGebert/ponytail",
       "firstSeenAt": "2026-12-12T05:24:46.194Z"
     },
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
-      "fullName": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "description": "",
-      "language": "Lua",
-      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "firstSeenAt": "2026-12-12T05:24:47.256Z"
-    },
     "twobirdsfly/Hentai-Park": {
       "fullName": "twobirdsfly/Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
@@ -140,20 +126,6 @@
       "url": "https://github.com/shanraisshan/claude-code-best-practice",
       "firstSeenAt": "2026-12-16T15:09:40.035Z"
     },
-    "vllm-project/vllm-ascend": {
-      "fullName": "vllm-project/vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "language": "Python",
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "firstSeenAt": "2026-12-16T15:09:40.073Z"
-    },
-    "aquasecurity/trivy": {
-      "fullName": "aquasecurity/trivy",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "language": "Go",
-      "url": "https://github.com/aquasecurity/trivy",
-      "firstSeenAt": "2026-12-16T15:09:40.891Z"
-    },
     "google-gemini/gemini-skills": {
       "fullName": "google-gemini/gemini-skills",
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
@@ -175,26 +147,12 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "firstSeenAt": "2026-12-18T14:46:40.501Z"
     },
-    "php/php-src": {
-      "fullName": "php/php-src",
-      "description": "The PHP Interpreter",
-      "language": "C",
-      "url": "https://github.com/php/php-src",
-      "firstSeenAt": "2026-12-18T14:46:40.516Z"
-    },
     "fastrepl/anarlog": {
       "fullName": "fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "url": "https://github.com/fastrepl/anarlog",
       "firstSeenAt": "2026-12-18T14:46:40.571Z"
-    },
-    "unitycatalog/unitycatalog": {
-      "fullName": "unitycatalog/unitycatalog",
-      "description": "Open, Multi-modal Catalog for Data & AI",
-      "language": "Java",
-      "url": "https://github.com/unitycatalog/unitycatalog",
-      "firstSeenAt": "2026-12-18T14:46:40.606Z"
     },
     "Ray-lea/Argus": {
       "fullName": "Ray-lea/Argus",
@@ -212,7 +170,7 @@
     },
     "sickn33/agentic-awesome-skills": {
       "fullName": "sickn33/agentic-awesome-skills",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "firstSeenAt": "2026-12-19T13:54:58.956Z"
@@ -674,17 +632,7 @@
     }
   },
   "snapshots": {
-    "obra/superpowers": [
-      {
-        "stars": 340511,
-        "at": "2026-12-19T04:24:20.920Z"
-      }
-    ],
     "stablyai/orca": [
-      {
-        "stars": 194810,
-        "at": "2026-12-19T04:24:22.715Z"
-      },
       {
         "stars": 195827,
         "at": "2026-12-19T13:55:00.746Z"
@@ -731,10 +679,6 @@
       }
     ],
     "BitterSecurity/Decepticon": [
-      {
-        "stars": 20068,
-        "at": "2026-12-19T04:24:21.826Z"
-      },
       {
         "stars": 20316,
         "at": "2026-12-19T13:54:59.840Z"
@@ -806,10 +750,6 @@
     ],
     "jesdga95/basalt": [
       {
-        "stars": 8344,
-        "at": "2026-12-19T04:24:22.638Z"
-      },
-      {
         "stars": 8481,
         "at": "2026-12-19T13:55:00.783Z"
       },
@@ -827,10 +767,6 @@
       }
     ],
     "magnitudedev/magnitude": [
-      {
-        "stars": 22429,
-        "at": "2026-12-19T04:24:22.694Z"
-      },
       {
         "stars": 22674,
         "at": "2026-12-19T13:55:00.697Z"
@@ -874,10 +810,6 @@
     ],
     "mksglu/context-mode": [
       {
-        "stars": 42570,
-        "at": "2026-12-19T04:24:21.879Z"
-      },
-      {
         "stars": 42734,
         "at": "2026-12-19T13:54:59.824Z"
       },
@@ -911,10 +843,6 @@
       }
     ],
     "langbot-app/LangBot": [
-      {
-        "stars": 25872,
-        "at": "2026-12-19T04:24:21.811Z"
-      },
       {
         "stars": 25994,
         "at": "2026-12-19T13:55:00.702Z"
@@ -950,10 +878,6 @@
     ],
     "koala73/worldmonitor": [
       {
-        "stars": 95618,
-        "at": "2026-12-19T04:24:22.669Z"
-      },
-      {
         "stars": 95670,
         "at": "2026-12-19T13:55:00.665Z"
       },
@@ -972,10 +896,6 @@
     ],
     "zed-industries/gpui": [
       {
-        "stars": 7796,
-        "at": "2026-12-19T04:24:21.834Z"
-      },
-      {
         "stars": 7911,
         "at": "2026-12-19T13:55:00.664Z"
       },
@@ -993,10 +913,6 @@
       }
     ],
     "NousResearch/hermes-agent": [
-      {
-        "stars": 274322,
-        "at": "2026-12-19T04:24:22.716Z"
-      },
       {
         "stars": 274431,
         "at": "2026-12-19T13:55:00.730Z"
@@ -1056,17 +972,7 @@
         "at": "2026-12-20T04:05:49.414Z"
       }
     ],
-    "PathOfBuildingCommunity/PathOfBuilding-PoE2": [
-      {
-        "stars": 2344,
-        "at": "2026-12-19T04:24:21.804Z"
-      }
-    ],
     "twobirdsfly/Hentai-Park": [
-      {
-        "stars": 19969,
-        "at": "2026-12-19T04:24:21.805Z"
-      },
       {
         "stars": 20263,
         "at": "2026-12-19T13:54:59.874Z"
@@ -1129,10 +1035,6 @@
       }
     ],
     "shiyu-coder/Kronos": [
-      {
-        "stars": 50171,
-        "at": "2026-12-19T04:24:22.660Z"
-      },
       {
         "stars": 50236,
         "at": "2026-12-19T13:55:00.716Z"
@@ -1215,10 +1117,6 @@
       }
     ],
     "mattpocock/skills": [
-      {
-        "stars": 352184,
-        "at": "2026-12-19T04:24:20.928Z"
-      },
       {
         "stars": 352663,
         "at": "2026-12-19T13:54:58.979Z"
@@ -1312,10 +1210,6 @@
     ],
     "openai/plugins": [
       {
-        "stars": 12062,
-        "at": "2026-12-19T04:24:20.982Z"
-      },
-      {
         "stars": 12211,
         "at": "2026-12-19T13:54:59.874Z"
       },
@@ -1397,10 +1291,6 @@
       }
     ],
     "shanraisshan/claude-code-best-practice": [
-      {
-        "stars": 73686,
-        "at": "2026-12-19T04:24:20.920Z"
-      },
       {
         "stars": 73958,
         "at": "2026-12-19T13:54:59.840Z"
@@ -1488,25 +1378,13 @@
       {
         "stars": 75870,
         "at": "2026-12-25T21:09:50.448Z"
-      }
-    ],
-    "vllm-project/vllm-ascend": [
+      },
       {
-        "stars": 3524,
-        "at": "2026-12-19T04:24:21.883Z"
-      }
-    ],
-    "aquasecurity/trivy": [
-      {
-        "stars": 41133,
-        "at": "2026-12-19T04:24:21.791Z"
+        "stars": 75949,
+        "at": "2026-12-26T05:01:31.844Z"
       }
     ],
     "google-gemini/gemini-skills": [
-      {
-        "stars": 6640,
-        "at": "2026-12-19T04:24:20.926Z"
-      },
       {
         "stars": 6859,
         "at": "2026-12-19T13:54:59.839Z"
@@ -1594,13 +1472,13 @@
       {
         "stars": 8194,
         "at": "2026-12-25T21:09:51.265Z"
+      },
+      {
+        "stars": 8238,
+        "at": "2026-12-26T05:01:32.740Z"
       }
     ],
     "commaai/openpilot": [
-      {
-        "stars": 65882,
-        "at": "2026-12-19T04:24:21.009Z"
-      },
       {
         "stars": 66027,
         "at": "2026-12-19T13:54:59.002Z"
@@ -1659,10 +1537,6 @@
       }
     ],
     "Leonxlnx/cinetic": [
-      {
-        "stars": 4192,
-        "at": "2026-12-19T04:24:20.964Z"
-      },
       {
         "stars": 4731,
         "at": "2026-12-19T13:54:58.985Z"
@@ -1750,19 +1624,13 @@
       {
         "stars": 12838,
         "at": "2026-12-25T21:09:50.416Z"
-      }
-    ],
-    "php/php-src": [
+      },
       {
-        "stars": 41999,
-        "at": "2026-12-19T04:24:20.950Z"
+        "stars": 13089,
+        "at": "2026-12-26T05:01:31.798Z"
       }
     ],
     "fastrepl/anarlog": [
-      {
-        "stars": 10632,
-        "at": "2026-12-19T04:24:20.986Z"
-      },
       {
         "stars": 10861,
         "at": "2026-12-19T13:54:59.013Z"
@@ -1850,19 +1718,13 @@
       {
         "stars": 14445,
         "at": "2026-12-25T21:09:50.449Z"
-      }
-    ],
-    "unitycatalog/unitycatalog": [
+      },
       {
-        "stars": 4079,
-        "at": "2026-12-19T04:24:20.938Z"
+        "stars": 14511,
+        "at": "2026-12-26T05:01:31.802Z"
       }
     ],
     "Ray-lea/Argus": [
-      {
-        "stars": 26341,
-        "at": "2026-12-19T04:24:21.811Z"
-      },
       {
         "stars": 27032,
         "at": "2026-12-19T13:54:59.814Z"
@@ -1950,13 +1812,13 @@
       {
         "stars": 37242,
         "at": "2026-12-25T21:09:51.260Z"
+      },
+      {
+        "stars": 37593,
+        "at": "2026-12-26T05:01:32.734Z"
       }
     ],
     "NVIDIA/physicsnemo": [
-      {
-        "stars": 3860,
-        "at": "2026-12-19T04:24:21.841Z"
-      },
       {
         "stars": 3977,
         "at": "2026-12-19T13:54:59.045Z"
@@ -2042,6 +1904,10 @@
       {
         "stars": 55024,
         "at": "2026-12-25T15:31:14.479Z"
+      },
+      {
+        "stars": 55085,
+        "at": "2026-12-26T05:01:32.697Z"
       }
     ],
     "0x4m4/hexstrike-ai": [
@@ -2108,6 +1974,10 @@
       {
         "stars": 16849,
         "at": "2026-12-25T21:09:51.237Z"
+      },
+      {
+        "stars": 16885,
+        "at": "2026-12-26T05:01:32.778Z"
       }
     ],
     "HiveForensics-AI/knolo-core": [
@@ -2300,6 +2170,10 @@
       {
         "stars": 124072,
         "at": "2026-12-25T21:09:51.282Z"
+      },
+      {
+        "stars": 124143,
+        "at": "2026-12-26T05:01:32.759Z"
       }
     ],
     "seemoo-lab/openhaystack": [
@@ -2392,6 +2266,10 @@
       {
         "stars": 43716,
         "at": "2026-12-25T21:09:51.287Z"
+      },
+      {
+        "stars": 43764,
+        "at": "2026-12-26T05:01:32.744Z"
       }
     ],
     "SnailSploit/Claude-Red": [
@@ -2502,6 +2380,10 @@
       {
         "stars": 24085,
         "at": "2026-12-25T21:09:51.265Z"
+      },
+      {
+        "stars": 24112,
+        "at": "2026-12-26T05:01:32.743Z"
       }
     ],
     "ag-ui-protocol/ag-ui": [
@@ -2662,6 +2544,10 @@
       {
         "stars": 13212,
         "at": "2026-12-25T21:09:50.398Z"
+      },
+      {
+        "stars": 13269,
+        "at": "2026-12-26T05:01:31.830Z"
       }
     ],
     "scenario-labs/skills": [
@@ -2780,6 +2666,10 @@
       {
         "stars": 12803,
         "at": "2026-12-25T21:09:50.486Z"
+      },
+      {
+        "stars": 12822,
+        "at": "2026-12-26T05:01:31.808Z"
       }
     ],
     "kalil0321/reverse-api-engineer": [
@@ -2822,6 +2712,10 @@
       {
         "stars": 11351,
         "at": "2026-12-25T21:09:49.632Z"
+      },
+      {
+        "stars": 11781,
+        "at": "2026-12-26T05:01:30.922Z"
       }
     ],
     "alibaba/open-code-review": [
@@ -2872,6 +2766,10 @@
       {
         "stars": 61227,
         "at": "2026-12-25T21:09:49.609Z"
+      },
+      {
+        "stars": 61341,
+        "at": "2026-12-26T05:01:30.984Z"
       }
     ],
     "google/skills": [
@@ -2998,6 +2896,10 @@
       {
         "stars": 171602,
         "at": "2026-12-25T21:09:49.614Z"
+      },
+      {
+        "stars": 171976,
+        "at": "2026-12-26T05:01:30.931Z"
       }
     ],
     "twbs/bootstrap": [
@@ -3114,6 +3016,10 @@
       {
         "stars": 8031,
         "at": "2026-12-25T21:09:51.294Z"
+      },
+      {
+        "stars": 8071,
+        "at": "2026-12-26T05:01:32.758Z"
       }
     ],
     "hacksider/Deep-Live-Cam": [
@@ -3176,6 +3082,10 @@
       {
         "stars": 30271,
         "at": "2026-12-25T21:09:49.638Z"
+      },
+      {
+        "stars": 30375,
+        "at": "2026-12-26T05:01:30.965Z"
       }
     ],
     "dmlc/xgboost": [
@@ -3372,6 +3282,10 @@
       {
         "stars": 10107,
         "at": "2026-12-25T21:09:49.638Z"
+      },
+      {
+        "stars": 10299,
+        "at": "2026-12-26T05:01:30.948Z"
       }
     ],
     "x119/OpenIHU": [
@@ -3408,6 +3322,10 @@
       {
         "stars": 112090,
         "at": "2026-12-25T21:09:50.471Z"
+      },
+      {
+        "stars": 112463,
+        "at": "2026-12-26T05:01:31.815Z"
       }
     ],
     "anthropics/skills": [
@@ -3454,6 +3372,10 @@
       {
         "stars": 17887,
         "at": "2026-12-25T21:09:49.607Z"
+      },
+      {
+        "stars": 18387,
+        "at": "2026-12-26T05:01:30.951Z"
       }
     ],
     "pydantic/monty": [
@@ -3476,6 +3398,10 @@
       {
         "stars": 10172,
         "at": "2026-12-25T21:09:49.653Z"
+      },
+      {
+        "stars": 10286,
+        "at": "2026-12-26T05:01:30.992Z"
       }
     ],
     "BerriAI/litellm": [
@@ -3498,6 +3424,10 @@
       {
         "stars": 66018,
         "at": "2026-12-25T21:09:50.442Z"
+      },
+      {
+        "stars": 66092,
+        "at": "2026-12-26T05:01:31.841Z"
       }
     ],
     "anomalyco/rune": [
@@ -3520,6 +3450,10 @@
       {
         "stars": 14651,
         "at": "2026-12-25T21:09:51.299Z"
+      },
+      {
+        "stars": 14714,
+        "at": "2026-12-26T05:01:32.767Z"
       }
     ],
     "ccch1mneyyy/dsh-Go": [
@@ -3530,6 +3464,10 @@
       {
         "stars": 77480,
         "at": "2026-12-25T21:09:49.654Z"
+      },
+      {
+        "stars": 78128,
+        "at": "2026-12-26T05:01:30.949Z"
       }
     ],
     "Gamer92000/echo-dot-assist": [
@@ -3540,6 +3478,10 @@
       {
         "stars": 3703,
         "at": "2026-12-25T21:09:49.642Z"
+      },
+      {
+        "stars": 3827,
+        "at": "2026-12-26T05:01:30.933Z"
       }
     ],
     "ccch1mneyyy/dsh-TUI": [
@@ -3550,6 +3492,10 @@
       {
         "stars": 9626,
         "at": "2026-12-25T21:09:49.655Z"
+      },
+      {
+        "stars": 9723,
+        "at": "2026-12-26T05:01:30.989Z"
       }
     ],
     "armanlife/arman-vpn-client": [
@@ -3560,6 +3506,10 @@
       {
         "stars": 2432,
         "at": "2026-12-25T21:09:50.469Z"
+      },
+      {
+        "stars": 2572,
+        "at": "2026-12-26T05:01:31.841Z"
       }
     ],
     "thesysdev/openui": [
@@ -3570,6 +3520,10 @@
       {
         "stars": 25883,
         "at": "2026-12-25T21:09:50.458Z"
+      },
+      {
+        "stars": 26166,
+        "at": "2026-12-26T05:01:31.926Z"
       }
     ],
     "0x0funky/agent-sprite-forge": [
@@ -3580,6 +3534,10 @@
       {
         "stars": 7350,
         "at": "2026-12-25T21:09:50.491Z"
+      },
+      {
+        "stars": 7509,
+        "at": "2026-12-26T05:01:31.819Z"
       }
     ]
   },
@@ -3600,6 +3558,8 @@
     "stablyai/orca|72h": "2026-12-24T15:29:47.070Z",
     "kalil0321/reverse-api-engineer|24h": "2026-12-24T15:29:47.070Z",
     "nextlevelbuilder/ui-ux-pro-max-skill|72h": "2026-12-25T15:31:15.654Z",
-    "kalil0321/reverse-api-engineer|72h": "2026-12-25T15:31:15.654Z"
+    "kalil0321/reverse-api-engineer|72h": "2026-12-25T15:31:15.654Z",
+    "Thysrael/Horizon|24h": "2026-12-26T05:01:33.103Z",
+    "pingdotgg/t3code|24h": "2026-12-26T05:01:33.103Z"
   }
 }
