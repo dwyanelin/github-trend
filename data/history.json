@@ -338,7 +338,7 @@
     },
     "Jakubantalik/transitions.dev": {
       "fullName": "Jakubantalik/transitions.dev",
-      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "language": "HTML",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "firstSeenAt": "2026-12-22T11:07:07.662Z"
@@ -643,14 +643,45 @@
       "language": "TypeScript",
       "url": "https://github.com/agegr/pi-web",
       "firstSeenAt": "2026-12-26T19:58:01.685Z"
+    },
+    "Panniantong/Agent-Reach": {
+      "fullName": "Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "firstSeenAt": "2026-12-27T15:09:30.133Z"
+    },
+    "HeyPuter/everything": {
+      "fullName": "HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "url": "https://github.com/HeyPuter/everything",
+      "firstSeenAt": "2026-12-27T15:09:30.162Z"
+    },
+    "openai/whisper": {
+      "fullName": "openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "url": "https://github.com/openai/whisper",
+      "firstSeenAt": "2026-12-27T15:09:30.197Z"
+    },
+    "NVIDIA/warp": {
+      "fullName": "NVIDIA/warp",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "language": "Python",
+      "url": "https://github.com/NVIDIA/warp",
+      "firstSeenAt": "2026-12-27T15:09:31.079Z"
+    },
+    "lusor-ai/lusor": {
+      "fullName": "lusor-ai/lusor",
+      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+      "language": "TypeScript",
+      "url": "https://github.com/lusor-ai/lusor",
+      "firstSeenAt": "2026-12-27T15:09:31.083Z"
     }
   },
   "snapshots": {
     "stablyai/orca": [
-      {
-        "stars": 198126,
-        "at": "2026-12-20T14:09:36.017Z"
-      },
       {
         "stars": 198605,
         "at": "2026-12-20T19:50:48.495Z"
@@ -677,10 +708,6 @@
       }
     ],
     "BitterSecurity/Decepticon": [
-      {
-        "stars": 20848,
-        "at": "2026-12-20T14:09:35.120Z"
-      },
       {
         "stars": 20994,
         "at": "2026-12-20T19:50:47.531Z"
@@ -732,10 +759,6 @@
     ],
     "magnitudedev/magnitude": [
       {
-        "stars": 23171,
-        "at": "2026-12-20T14:09:35.972Z"
-      },
-      {
         "stars": 23306,
         "at": "2026-12-20T19:50:48.377Z"
       },
@@ -758,10 +781,6 @@
     ],
     "mksglu/context-mode": [
       {
-        "stars": 43071,
-        "at": "2026-12-20T14:09:35.153Z"
-      },
-      {
         "stars": 43166,
         "at": "2026-12-20T19:50:47.564Z"
       },
@@ -776,10 +795,6 @@
     ],
     "langbot-app/LangBot": [
       {
-        "stars": 26217,
-        "at": "2026-12-20T14:09:35.959Z"
-      },
-      {
         "stars": 26276,
         "at": "2026-12-20T19:50:48.382Z"
       },
@@ -793,10 +808,6 @@
       }
     ],
     "NousResearch/hermes-agent": [
-      {
-        "stars": 274740,
-        "at": "2026-12-20T14:09:35.982Z"
-      },
       {
         "stars": 274821,
         "at": "2026-12-20T19:50:48.449Z"
@@ -819,10 +830,6 @@
       }
     ],
     "twobirdsfly/Hentai-Park": [
-      {
-        "stars": 20683,
-        "at": "2026-12-20T14:09:35.065Z"
-      },
       {
         "stars": 20912,
         "at": "2026-12-20T19:50:47.505Z"
@@ -866,10 +873,6 @@
     ],
     "shiyu-coder/Kronos": [
       {
-        "stars": 50353,
-        "at": "2026-12-20T14:09:35.953Z"
-      },
-      {
         "stars": 50380,
         "at": "2026-12-20T19:50:48.408Z"
       },
@@ -883,10 +886,6 @@
       }
     ],
     "abhinavxd/libredesk": [
-      {
-        "stars": 5505,
-        "at": "2026-12-20T14:09:36.082Z"
-      },
       {
         "stars": 5558,
         "at": "2026-12-20T19:50:47.566Z"
@@ -931,10 +930,6 @@
       }
     ],
     "mattpocock/skills": [
-      {
-        "stars": 353545,
-        "at": "2026-12-20T14:09:35.985Z"
-      },
       {
         "stars": 353733,
         "at": "2026-12-20T19:50:48.447Z"
@@ -1008,10 +1003,6 @@
     ],
     "openai/plugins": [
       {
-        "stars": 12369,
-        "at": "2026-12-20T14:09:35.103Z"
-      },
-      {
         "stars": 12420,
         "at": "2026-12-20T19:50:47.514Z"
       },
@@ -1073,10 +1064,6 @@
       }
     ],
     "shanraisshan/claude-code-best-practice": [
-      {
-        "stars": 74262,
-        "at": "2026-12-20T14:09:35.106Z"
-      },
       {
         "stars": 74378,
         "at": "2026-12-20T19:50:47.563Z"
@@ -1167,10 +1154,6 @@
       }
     ],
     "google-gemini/gemini-skills": [
-      {
-        "stars": 7369,
-        "at": "2026-12-20T14:09:36.011Z"
-      },
       {
         "stars": 7418,
         "at": "2026-12-20T19:50:48.382Z"
@@ -1288,10 +1271,6 @@
     ],
     "Leonxlnx/cinetic": [
       {
-        "stars": 6173,
-        "at": "2026-12-20T14:09:34.209Z"
-      },
-      {
         "stars": 6591,
         "at": "2026-12-20T19:50:46.663Z"
       },
@@ -1378,13 +1357,13 @@
       {
         "stars": 13824,
         "at": "2026-12-27T04:50:58.992Z"
+      },
+      {
+        "stars": 14134,
+        "at": "2026-12-27T15:09:31.084Z"
       }
     ],
     "fastrepl/anarlog": [
-      {
-        "stars": 11398,
-        "at": "2026-12-20T14:09:34.191Z"
-      },
       {
         "stars": 11598,
         "at": "2026-12-20T19:50:46.628Z"
@@ -1472,13 +1451,13 @@
       {
         "stars": 14702,
         "at": "2026-12-27T04:50:58.966Z"
+      },
+      {
+        "stars": 14810,
+        "at": "2026-12-27T15:09:31.129Z"
       }
     ],
     "Ray-lea/Argus": [
-      {
-        "stars": 28580,
-        "at": "2026-12-20T14:09:35.056Z"
-      },
       {
         "stars": 28965,
         "at": "2026-12-20T19:50:47.515Z"
@@ -1566,13 +1545,13 @@
       {
         "stars": 38894,
         "at": "2026-12-27T04:50:59.842Z"
+      },
+      {
+        "stars": 39561,
+        "at": "2026-12-27T15:09:31.941Z"
       }
     ],
     "sickn33/agentic-awesome-skills": [
-      {
-        "stars": 52494,
-        "at": "2026-12-20T14:09:34.216Z"
-      },
       {
         "stars": 52662,
         "at": "2026-12-20T19:50:46.658Z"
@@ -1640,6 +1619,10 @@
       {
         "stars": 55242,
         "at": "2026-12-27T04:50:59.826Z"
+      },
+      {
+        "stars": 55353,
+        "at": "2026-12-27T15:09:31.102Z"
       }
     ],
     "0x4m4/hexstrike-ai": [
@@ -1698,10 +1681,6 @@
     ],
     "HiveForensics-AI/knolo-core": [
       {
-        "stars": 631,
-        "at": "2026-12-20T14:09:34.201Z"
-      },
-      {
         "stars": 719,
         "at": "2026-12-20T19:50:46.599Z"
       },
@@ -1723,10 +1702,6 @@
       }
     ],
     "google/GNM": [
-      {
-        "stars": 3660,
-        "at": "2026-12-20T14:09:34.245Z"
-      },
       {
         "stars": 3966,
         "at": "2026-12-20T19:50:46.631Z"
@@ -1782,13 +1757,13 @@
       {
         "stars": 10240,
         "at": "2026-12-27T04:50:58.985Z"
+      },
+      {
+        "stars": 10419,
+        "at": "2026-12-27T15:09:31.084Z"
       }
     ],
     "antirez/ds4": [
-      {
-        "stars": 24964,
-        "at": "2026-12-20T14:09:34.175Z"
-      },
       {
         "stars": 25008,
         "at": "2026-12-20T19:50:46.614Z"
@@ -1803,10 +1778,6 @@
       }
     ],
     "immich-app/immich": [
-      {
-        "stars": 122668,
-        "at": "2026-12-20T14:09:35.070Z"
-      },
       {
         "stars": 122843,
         "at": "2026-12-20T19:50:47.551Z"
@@ -1858,6 +1829,10 @@
       {
         "stars": 124329,
         "at": "2026-12-27T04:50:59.856Z"
+      },
+      {
+        "stars": 124412,
+        "at": "2026-12-27T15:09:31.994Z"
       }
     ],
     "HKUDS/Vibe-Trading": [
@@ -1936,13 +1911,13 @@
       {
         "stars": 44018,
         "at": "2026-12-27T04:50:59.875Z"
+      },
+      {
+        "stars": 44187,
+        "at": "2026-12-27T15:09:31.070Z"
       }
     ],
     "SnailSploit/Claude-Red": [
-      {
-        "stars": 12767,
-        "at": "2026-12-20T14:09:34.181Z"
-      },
       {
         "stars": 12861,
         "at": "2026-12-20T19:50:46.720Z"
@@ -1957,10 +1932,6 @@
       }
     ],
     "google-research/harness2": [
-      {
-        "stars": 30610,
-        "at": "2026-12-20T14:09:34.201Z"
-      },
       {
         "stars": 30782,
         "at": "2026-12-20T19:50:46.673Z"
@@ -1995,10 +1966,6 @@
       }
     ],
     "1jehuang/jcode": [
-      {
-        "stars": 22881,
-        "at": "2026-12-20T14:09:34.229Z"
-      },
       {
         "stars": 22983,
         "at": "2026-12-20T19:50:46.667Z"
@@ -2054,10 +2021,6 @@
     ],
     "ag-ui-protocol/ag-ui": [
       {
-        "stars": 23171,
-        "at": "2026-12-20T14:09:34.259Z"
-      },
-      {
         "stars": 23263,
         "at": "2026-12-20T19:50:46.619Z"
       },
@@ -2071,10 +2034,6 @@
       }
     ],
     "openhackai/OpenHack": [
-      {
-        "stars": 2458,
-        "at": "2026-12-20T14:09:35.038Z"
-      },
       {
         "stars": 2741,
         "at": "2026-12-20T19:50:47.549Z"
@@ -2114,23 +2073,19 @@
       {
         "stars": 5638,
         "at": "2026-12-23T18:47:31.203Z"
+      },
+      {
+        "stars": 6110,
+        "at": "2026-12-27T15:09:31.056Z"
       }
     ],
     "ZigZagBoi1/V14.00-v14.23-Research": [
-      {
-        "stars": 855,
-        "at": "2026-12-20T14:09:35.052Z"
-      },
       {
         "stars": 918,
         "at": "2026-12-20T23:10:26.231Z"
       }
     ],
     "debpalash/VoiceStudio": [
-      {
-        "stars": 130853,
-        "at": "2026-12-20T14:09:35.084Z"
-      },
       {
         "stars": 131196,
         "at": "2026-12-20T19:50:47.518Z"
@@ -2230,6 +2185,10 @@
       {
         "stars": 13386,
         "at": "2026-12-27T04:50:59.011Z"
+      },
+      {
+        "stars": 13448,
+        "at": "2026-12-27T15:09:31.942Z"
       }
     ],
     "scenario-labs/skills": [
@@ -2368,6 +2327,10 @@
       {
         "stars": 12896,
         "at": "2026-12-27T04:50:58.994Z"
+      },
+      {
+        "stars": 12934,
+        "at": "2026-12-27T15:09:31.103Z"
       }
     ],
     "kalil0321/reverse-api-engineer": [
@@ -2430,6 +2393,10 @@
       {
         "stars": 13144,
         "at": "2026-12-27T04:50:58.099Z"
+      },
+      {
+        "stars": 13601,
+        "at": "2026-12-27T15:09:31.049Z"
       }
     ],
     "alibaba/open-code-review": [
@@ -2782,6 +2749,10 @@
       {
         "stars": 8211,
         "at": "2026-12-27T04:50:59.797Z"
+      },
+      {
+        "stars": 8304,
+        "at": "2026-12-27T15:09:31.961Z"
       }
     ],
     "hacksider/Deep-Live-Cam": [
@@ -2832,6 +2803,10 @@
       {
         "stars": 102489,
         "at": "2026-12-27T04:50:59.868Z"
+      },
+      {
+        "stars": 102587,
+        "at": "2026-12-27T15:09:32.014Z"
       }
     ],
     "solidjs/solid": [
@@ -2880,6 +2855,10 @@
       {
         "stars": 30549,
         "at": "2026-12-27T04:50:59.818Z"
+      },
+      {
+        "stars": 30594,
+        "at": "2026-12-27T15:09:31.959Z"
       }
     ],
     "dmlc/xgboost": [
@@ -3096,6 +3075,10 @@
       {
         "stars": 10863,
         "at": "2026-12-27T04:50:58.109Z"
+      },
+      {
+        "stars": 11105,
+        "at": "2026-12-27T15:09:30.172Z"
       }
     ],
     "x119/OpenIHU": [
@@ -3202,6 +3185,10 @@
       {
         "stars": 19844,
         "at": "2026-12-27T04:50:58.120Z"
+      },
+      {
+        "stars": 20551,
+        "at": "2026-12-27T15:09:30.132Z"
       }
     ],
     "pydantic/monty": [
@@ -3396,6 +3383,10 @@
       {
         "stars": 8180,
         "at": "2026-12-27T04:50:58.054Z"
+      },
+      {
+        "stars": 8660,
+        "at": "2026-12-27T15:09:30.163Z"
       }
     ],
     "anthropics/claude-code-action": [
@@ -3432,6 +3423,10 @@
       {
         "stars": 15423,
         "at": "2026-12-27T04:50:58.086Z"
+      },
+      {
+        "stars": 15760,
+        "at": "2026-12-27T15:09:30.231Z"
       }
     ],
     "future-agi/future-agi": [
@@ -3468,6 +3463,10 @@
       {
         "stars": 7369,
         "at": "2026-12-27T04:50:58.992Z"
+      },
+      {
+        "stars": 7708,
+        "at": "2026-12-27T15:09:30.132Z"
       }
     ],
     "opendatalab/MinerU": [
@@ -3486,6 +3485,10 @@
       {
         "stars": 86474,
         "at": "2026-12-27T04:50:58.993Z"
+      },
+      {
+        "stars": 86868,
+        "at": "2026-12-27T15:09:30.191Z"
       }
     ],
     "meta/astryx": [
@@ -3536,6 +3539,40 @@
       {
         "stars": 9352,
         "at": "2026-12-27T04:50:59.035Z"
+      },
+      {
+        "stars": 9461,
+        "at": "2026-12-27T15:09:30.220Z"
+      }
+    ],
+    "Panniantong/Agent-Reach": [
+      {
+        "stars": 126085,
+        "at": "2026-12-27T15:09:30.133Z"
+      }
+    ],
+    "HeyPuter/everything": [
+      {
+        "stars": 13488,
+        "at": "2026-12-27T15:09:30.162Z"
+      }
+    ],
+    "openai/whisper": [
+      {
+        "stars": 116015,
+        "at": "2026-12-27T15:09:30.197Z"
+      }
+    ],
+    "NVIDIA/warp": [
+      {
+        "stars": 7854,
+        "at": "2026-12-27T15:09:31.079Z"
+      }
+    ],
+    "lusor-ai/lusor": [
+      {
+        "stars": 1418,
+        "at": "2026-12-27T15:09:31.083Z"
       }
     ]
   },
